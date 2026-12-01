@@ -22,6 +22,8 @@ $PY -I scripts/brand.py             # icon.png, apple-icon.png, opengraph-image.
 ```
 `node_modules` is a symlink to `~/Desktop/nudes/node_modules` (same package.json) — the user's disk is tight. Base code copied from ~/Desktop/slstyle (onebyone layout). In Playwright use `http://127.0.0.1:3054`. Scraping: Playwright MCP in the user's Chrome (logged-in Instagram) — intercept graphql responses while scrolling the profile (posts → `research/ig.json`, video URLs → `research/vids.json`).
 
+GitHub: plvn-code/brooklyn (public, `~/.local/bin/gh`). Vercel: vladgogal account, project **brooklyn-shop** (framework nextjs + SSO off set via the API PATCH /v9/projects). Deploy: `vercel --global-config ~/.vercel-crm deploy --prod --yes`, then **re-point the alias**: `vercel --global-config ~/.vercel-crm alias set <deployment url> brooklyn-shop-if.vercel.app` → https://brooklyn-shop-if.vercel.app (brooklyn-shop.vercel.app belongs to someone else — a Kyiv brand). CLI deploys only. Env: NEXT_PUBLIC_SITE_URL=https://brooklyn-shop-if.vercel.app; noindex until launch. Commit + push + deploy after each finished task.
+
 ## Design
 - onebyone.ua layout: black note bar (one rotating line), header (Новинки · Каталог · Образи — logo — Доставка · Шоурум + icons; transparent over the hero, solid after scroll, hides on scroll down), full-screen hero with 3 slides of 9:16 reel frames (one frame on phones, triptych on desktop), swipe + progress dots.
 - Logo = live text: «BROOKLYN» Cormorant Garamond 600 caps + italic «Shop» under the end (their wall sign). Everything else Commissioner (onebyone's TT Norms Pro twin), headings uppercase 300 with wide tracking.

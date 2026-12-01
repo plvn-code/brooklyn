@@ -6,7 +6,7 @@
 - Home (hero, новинки, categories, образи, Reels «Примірки в шоурумі», statement, showroom), catalogue with chips, size filter and sorting, product page (colours switch the gallery, looks by pieces), showroom page, info pages (how to order, delivery & payment, exchange, sizes, contacts), bag → order form (delivery NP / Укрпошта / pickup, payment card / COD) → text for Direct (no bot yet), wishlist, 404, favicon + link preview.
 
 ## Next
-- GitHub / Vercel — not created yet (ask the user).
+- Live: https://brooklyn-shop-if.vercel.app (Vercel project brooklyn-shop, vladgogal). GitHub: github.com/plvn-code/brooklyn. noindex until the real domain.
 - Telegram bot for orders (optional): `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`.
 
 ## Questions for the client
