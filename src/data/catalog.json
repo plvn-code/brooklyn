@@ -1,0 +1,5340 @@
+{
+ "products": [
+  {
+   "slug": "kurtka-ekoshkira-zymova",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Зимова куртка з екошкіри",
+   "price": 4200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Куртка з екошкіри з хутряним коміром — стильний акцент зимового образу. Трендовий дизайн, комфортна посадка і тепло в холодну пору року.",
+   "details": [
+    "Екошкіра",
+    "Хутряний комір",
+    "Утеплена"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "DgTEc8low_m_0",
+      "DgTEc8low_m_f0",
+      "DgTEc8low_m_f7",
+      "DgTEc8low_m_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DgTEc8low_m_0",
+    "DgTEc8low_m_f0",
+    "DgTEc8low_m_f7",
+    "DgTEc8low_m_f9"
+   ],
+   "source": "DgTEc8low_m",
+   "date": "2026-11-28",
+   "isNew": true
+  },
+  {
+   "slug": "kurtka-zamsheva-z-khutrom",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Куртка з хутряним коміром",
+   "price": 4200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Куртка, яка стане акцентом образу: мʼякий шоколадний відтінок і обʼємний хутряний комір. Комфортна, практична та дуже актуальна цього сезону.",
+   "details": [
+    "Хутряний комір",
+    "Вкорочена довжина"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#4a3127",
+     "photos": [
+      "DgRvQ3zICCK_f4",
+      "DgRvQ3zICCK_f9",
+      "DgRvQ3zICCK_f8",
+      "DgRvQ3zICCK_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DgRvQ3zICCK_f4",
+    "DgRvQ3zICCK_f9",
+    "DgRvQ3zICCK_f8",
+    "DgRvQ3zICCK_f6"
+   ],
+   "source": "DgRvQ3zICCK",
+   "date": "2026-11-28",
+   "isNew": true
+  },
+  {
+   "slug": "kurtka-pufer",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Куртка-пуфер",
+   "price": 4990,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S/M",
+    "L/XL"
+   ],
+   "lead": "Куртки-пуфери — стиль, комфорт і тепло в одній моделі. Обʼємний силует, глянцеве або матове покриття, капюшон — легко поєднуються з будь-яким образом.",
+   "details": [
+    "Розміри: S/M, L/XL",
+    "Знову в наявності"
+   ],
+   "colors": [
+    {
+     "name": "Бордо",
+     "hex": "#6d1630",
+     "photos": [
+      "DfmkLE-I1v8_0",
+      "DfmkLE-I1v8_f3",
+      "DfmkLE-I1v8_f1"
+     ]
+    },
+    {
+     "name": "Темно-синій",
+     "hex": "#1d2747",
+     "photos": [
+      "Df4omykIkhJ_f0",
+      "Df4omykIkhJ_f7",
+      "Df4omykIkhJ_f9",
+      "DfmkLE-I1v8_f7"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#ece6da",
+     "photos": [
+      "Df4omykIkhJ_f3",
+      "Df4omykIkhJ_f4",
+      "DfmkLE-I1v8_f5"
+     ]
+    },
+    {
+     "name": "Сірий",
+     "hex": "#b9b9b9",
+     "photos": [
+      "DfmkLE-I1v8_f4"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "DfmkLE-I1v8_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DfmkLE-I1v8_0",
+    "DfmkLE-I1v8_f3",
+    "DfmkLE-I1v8_f1",
+    "Df4omykIkhJ_f0",
+    "Df4omykIkhJ_f7",
+    "Df4omykIkhJ_f9",
+    "DfmkLE-I1v8_f7",
+    "Df4omykIkhJ_f3",
+    "Df4omykIkhJ_f4",
+    "DfmkLE-I1v8_f5",
+    "DfmkLE-I1v8_f4",
+    "DfmkLE-I1v8_f9"
+   ],
+   "source": "DfmkLE-I1v8",
+   "date": "2026-11-18",
+   "isNew": true
+  },
+  {
+   "slug": "pukhovyk-z-kapiushonom",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Пуховик з капюшоном",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Теплий стьобаний пуховик шоколадного відтінку з обʼємним капюшоном — для найхолодніших днів.",
+   "details": [
+    "Обʼємний капюшон",
+    "Стьобаний"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#3b2a24",
+     "photos": [
+      "DgPh9A3IwYF_0",
+      "DgPh9A3IwYF_f5",
+      "DgPh9A3IwYF_f7",
+      "DgPh9A3IwYF_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DgPh9A3IwYF_0",
+    "DgPh9A3IwYF_f5",
+    "DgPh9A3IwYF_f7",
+    "DgPh9A3IwYF_f8"
+   ],
+   "source": "DgPh9A3IwYF",
+   "date": "2026-11-27",
+   "isNew": true
+  },
+  {
+   "slug": "kurtka-z-poiasom-shokolad",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Куртка з поясом",
+   "price": 4290,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Куртка в актуальному шоколадному відтінку — стиль, комфорт і тепло в одному образі. Пояс підкреслює талію.",
+   "details": [
+    "Пояс на талії",
+    "Подовжена"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#3e2c26",
+     "photos": [
+      "Df62gJkov_c_f3",
+      "Df62gJkov_c_f5",
+      "Df62gJkov_c_f0"
+     ]
+    }
+   ],
+   "photos": [
+    "Df62gJkov_c_f3",
+    "Df62gJkov_c_f5",
+    "Df62gJkov_c_f0"
+   ],
+   "source": "Df62gJkov_c",
+   "date": "2026-11-19",
+   "isNew": true
+  },
+  {
+   "slug": "palto-premium-ukrainskyi-brend",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Пальто преміум-класу",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Пальто від українського бренду: бездоганний крій, якісні матеріали та стиль, що не підвладний часу. Довжина максі й пояс.",
+   "details": [
+    "Український бренд",
+    "Довжина максі",
+    "Пояс"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#5a4238",
+     "photos": [
+      "Df6ckzhomRN_f5",
+      "Df6ckzhomRN_f0",
+      "Df6ckzhomRN_f8",
+      "Df6ckzhomRN_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "Df6ckzhomRN_f5",
+    "Df6ckzhomRN_f0",
+    "Df6ckzhomRN_f8",
+    "Df6ckzhomRN_f7"
+   ],
+   "source": "Df6ckzhomRN",
+   "date": "2026-11-19",
+   "isNew": true
+  },
+  {
+   "slug": "palto-vilnyi-sylu",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Пальто вільного силуету",
+   "price": 3590,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Пальто в лаконічному дизайні: вільний силует, акцентні ґудзики та універсальний фасон, який легко впишеться в будь-який гардероб.",
+   "details": [
+    "Вільний силует",
+    "Акцентні ґудзики"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#2e221e",
+     "photos": [
+      "DfzEXF1IUwR_f4",
+      "DfzEXF1IUwR_f9",
+      "DfzEXF1IUwR_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DfzEXF1IUwR_f4",
+    "DfzEXF1IUwR_f9",
+    "DfzEXF1IUwR_f1"
+   ],
+   "source": "DfzEXF1IUwR",
+   "date": "2026-11-16",
+   "isNew": true
+  },
+  {
+   "slug": "palto-ukorochene",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Укорочене пальто",
+   "price": 2800,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Укорочене двобортне пальто — акцент осінньо-зимового образу. Елегантний силует, комфорт і актуальний фасон на кожен день.",
+   "details": [
+    "Двобортне",
+    "Укорочене"
+   ],
+   "colors": [
+    {
+     "name": "Графіт",
+     "hex": "#3a3a3c",
+     "photos": [
+      "DfaPh3sojhN_f0",
+      "DfaPh3sojhN_f8",
+      "DfaPh3sojhN_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DfaPh3sojhN_f0",
+    "DfaPh3sojhN_f8",
+    "DfaPh3sojhN_f4"
+   ],
+   "source": "DfaPh3sojhN",
+   "date": "2026-11-06",
+   "isNew": true
+  },
+  {
+   "slug": "kurtka-ukorochena-pukhova",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Укорочена куртка",
+   "price": 4690,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Укорочені куртки, які підкорюють з першого погляду: стильний крій і ідеальна довжина для трендових образів. Легко поєднуються з джинсами, штанами та спідницями.",
+   "details": [
+    "Укорочена довжина",
+    "Капюшон"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#efebe3",
+     "photos": [
+      "DfCYK46Ij-4_f4",
+      "DfCYK46Ij-4_f8",
+      "DfCYK46Ij-4_f2"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#1a1a1a",
+     "photos": [
+      "DfCYK46Ij-4_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DfCYK46Ij-4_f4",
+    "DfCYK46Ij-4_f8",
+    "DfCYK46Ij-4_f2",
+    "DfCYK46Ij-4_0"
+   ],
+   "source": "DfCYK46Ij-4",
+   "date": "2026-10-28",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-z-poiasom-tepla",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Тепла куртка з поясом",
+   "price": 4990,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS/S",
+    "M/L"
+   ],
+   "lead": "Нові куртки — ідеальне поєднання тепла, стилю та легкості. Забудь про холодний вітер і почувайся затишно за будь-якої погоди.",
+   "details": [
+    "Розміри: XS–S, M–L",
+    "Пояс на талії"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#3b2b25",
+     "photos": [
+      "De9-L9CoZTW_f3",
+      "De9-L9CoZTW_f5",
+      "De9-L9CoZTW_f1"
+     ]
+    },
+    {
+     "name": "Рожевий",
+     "hex": "#efb7c6",
+     "photos": [
+      "De9-L9CoZTW_0",
+      "De9-L9CoZTW_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "De9-L9CoZTW_f3",
+    "De9-L9CoZTW_f5",
+    "De9-L9CoZTW_f1",
+    "De9-L9CoZTW_0",
+    "De9-L9CoZTW_f9"
+   ],
+   "source": "De9-L9CoZTW",
+   "date": "2026-10-26",
+   "isNew": false
+  },
+  {
+   "slug": "pufer-teplyi",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Пуфер обʼємний",
+   "price": 4300,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Тепло + стиль = ідеальний пуфер. Саме та річ, яка легко впишеться в осінньо-зимові образи.",
+   "details": [
+    "Обʼємний силует",
+    "Комір-стійка"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#3a2a24",
+     "photos": [
+      "Dd8WSoDIJOY_f5",
+      "Dd8WSoDIJOY_f0"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#efebe2",
+     "photos": [
+      "Dd8WSoDIJOY_f2",
+      "Dd8WSoDIJOY_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd8WSoDIJOY_f5",
+    "Dd8WSoDIJOY_f0",
+    "Dd8WSoDIJOY_f2",
+    "Dd8WSoDIJOY_f4"
+   ],
+   "source": "Dd8WSoDIJOY",
+   "date": "2026-10-01",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-pufer-rozheva",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Укорочений пуфер",
+   "price": 2100,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Стильна куртка на осінь: комфортна, актуальна і легко доповнить будь-який образ. Та сама річ, яку захочеться носити щодня.",
+   "details": [
+    "Укорочена",
+    "Комір-стійка"
+   ],
+   "colors": [
+    {
+     "name": "Рожевий",
+     "hex": "#f06fae",
+     "photos": [
+      "DdHTD8_INXv_f1",
+      "DdHTD8_INXv_f4",
+      "DdHTD8_INXv_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DdHTD8_INXv_f1",
+    "DdHTD8_INXv_f4",
+    "DdHTD8_INXv_f7"
+   ],
+   "source": "DdHTD8_INXv",
+   "date": "2026-09-10",
+   "isNew": false
+  },
+  {
+   "slug": "teddy-bomber",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Teddy-бомбер",
+   "price": 2200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Teddy-бомбер — коли тепло може виглядати стильно. Мʼяка пухнаста фактура й обʼємний силует для осінніх образів.",
+   "details": [
+    "Фактура teddy",
+    "Обʼємний крій"
+   ],
+   "colors": [
+    {
+     "name": "Карамель",
+     "hex": "#a8774f",
+     "photos": [
+      "Den_ExYIwyy_f6",
+      "Den_ExYIwyy_f8"
+     ]
+    },
+    {
+     "name": "Графіт",
+     "hex": "#2f3034",
+     "photos": [
+      "Den_ExYIwyy_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "Den_ExYIwyy_f6",
+    "Den_ExYIwyy_f8",
+    "Den_ExYIwyy_f1"
+   ],
+   "source": "Den_ExYIwyy",
+   "date": "2026-10-18",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-oversize-molochna",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Молочна куртка oversize",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Обʼємний силует, комфортна посадка й універсальний молочний відтінок — ідеальний варіант для стильних образів на кожен день.",
+   "details": [
+    "Oversize",
+    "Манжети на резинці"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#ece4d3",
+     "photos": [
+      "DeFIRAIIsCY_f1",
+      "DeFIRAIIsCY_f5",
+      "DeFIRAIIsCY_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DeFIRAIIsCY_f1",
+    "DeFIRAIIsCY_f5",
+    "DeFIRAIIsCY_f9"
+   ],
+   "source": "DeFIRAIIsCY",
+   "date": "2026-10-04",
+   "isNew": false
+  },
+  {
+   "slug": "trench-bezhevyi-eko",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Бежевий еко-тренч",
+   "price": 3100,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "lead": "Укорочений тренч з поясом — must have цієї осені. Поєднуйте з денімом, брюками або сукнями.",
+   "details": [
+    "Розміри: M, L",
+    "Пояс"
+   ],
+   "colors": [
+    {
+     "name": "Бежевий",
+     "hex": "#b79574",
+     "photos": [
+      "Dds5da-IbtL_f2",
+      "Dds5da-IbtL_f5",
+      "Dds5da-IbtL_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dds5da-IbtL_f2",
+    "Dds5da-IbtL_f5",
+    "Dds5da-IbtL_f8"
+   ],
+   "source": "Dds5da-IbtL",
+   "date": "2026-09-25",
+   "isNew": false
+  },
+  {
+   "slug": "trench-dovhyi",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Довгий тренч",
+   "price": 3800,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Тренч",
+     "price": 3800,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Лосини",
+     "price": 1100,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Тренч + лосини: елегантність, комфорт і стиль в одному образі. Тренч і лосини можна взяти окремо.",
+   "details": [
+    "Тренч — 3 800 ₴",
+    "Лосини — 1 100 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Бежевий",
+     "hex": "#c3ab8c",
+     "photos": [
+      "DdRrBn2Iw20_0",
+      "DdRrBn2Iw20_f2",
+      "DdRrBn2Iw20_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DdRrBn2Iw20_0",
+    "DdRrBn2Iw20_f2",
+    "DdRrBn2Iw20_f5"
+   ],
+   "source": "DdRrBn2Iw20",
+   "date": "2026-09-14",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-ta-spidnytsia-shokolad",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Куртка і спідниця шоколадного відтінку",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Куртка",
+     "price": 3990,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Спідниця",
+     "price": 1400,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Шоколадний відтінок, у який неможливо не закохатися. Куртка + спідниця — поєднання для образу, який виглядає дорого та актуально.",
+   "details": [
+    "Куртка — 3 990 ₴",
+    "Спідниця — 1 400 ₴",
+    "Підкажемо розмір у Direct"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#3c2a24",
+     "photos": [
+      "DdEKu6Wo01i_f0",
+      "DdEKu6Wo01i_f3",
+      "DdEKu6Wo01i_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DdEKu6Wo01i_f0",
+    "DdEKu6Wo01i_f3",
+    "DdEKu6Wo01i_f6"
+   ],
+   "source": "DdEKu6Wo01i",
+   "date": "2026-09-09",
+   "isNew": false
+  },
+  {
+   "slug": "zhyletka-eko-pukh",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Жилетка з еко-пуху",
+   "price": 2200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Жилетка з еко-пуху легко впишеться в осінній гардероб: носіть із сорочками, лонгслівами або як самостійний акцент.",
+   "details": [
+    "Еко-пух",
+    "В образі: сорочка — 1 790 ₴, лонг — 990 ₴, джинси — 2 590 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#ede8de",
+     "photos": [
+      "DdBjPAco2kJ_f2",
+      "DdBjPAco2kJ_f6",
+      "DdBjPAco2kJ_f0"
+     ]
+    }
+   ],
+   "photos": [
+    "DdBjPAco2kJ_f2",
+    "DdBjPAco2kJ_f6",
+    "DdBjPAco2kJ_f0"
+   ],
+   "source": "DdBjPAco2kJ",
+   "date": "2026-09-08",
+   "isNew": false
+  },
+  {
+   "slug": "bomber-zamshevyi",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Бомбер замшевий",
+   "price": 3900,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Бомбер, який закохує з першого погляду: мʼяка фактура, асиметрична блискавка і комфортна посадка на кожен день.",
+   "details": [
+    "Асиметрична застібка",
+    "Манжети на резинці"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#5a4032",
+     "photos": [
+      "DcIT60FIS4__0",
+      "DcIT60FIS4__f3",
+      "DcIT60FIS4__f8",
+      "DcIT60FIS4__f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DcIT60FIS4__0",
+    "DcIT60FIS4__f3",
+    "DcIT60FIS4__f8",
+    "DcIT60FIS4__f9"
+   ],
+   "source": "DcIT60FIS4_",
+   "date": "2026-08-17",
+   "isNew": false
+  },
+  {
+   "slug": "bomber-ekoshkira-asymetrychnyi",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Бомбер з екошкіри асиметричний",
+   "price": 3600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S/M (42–46)"
+   ],
+   "lead": "Бомбер з еко-шкіри з акцентним асиметричним кроєм: високий комір, комфортна посадка й унікальний силует для щоденних образів. Також у чорному, бордо і молочному.",
+   "details": [
+    "Щільна екошкіра",
+    "Підкладка: 55% віскоза, 45% поліестер",
+    "Розмір S/M (42–46)",
+    "Кольори: чорний, шоколад, бордо, молоко"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#3b2620",
+     "photos": [
+      "Db5LFRbo_4l_f4",
+      "Db5LFRbo_4l_f3",
+      "Db5LFRbo_4l_f8",
+      "Db5LFRbo_4l_f2",
+      "Db5LFRbo_4l_0"
+     ]
+    }
+   ],
+   "photos": [
+    "Db5LFRbo_4l_f4",
+    "Db5LFRbo_4l_f3",
+    "Db5LFRbo_4l_f8",
+    "Db5LFRbo_4l_f2",
+    "Db5LFRbo_4l_0"
+   ],
+   "source": "Db5LFRbo_4l",
+   "date": "2026-08-11",
+   "isNew": false
+  },
+  {
+   "slug": "bomber-chornyi",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Бомбер з екошкіри",
+   "price": 3900,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Бомбер, який легко вписується в будь-який образ: стильний, комфортний і актуальний. Поєднуйте з джинсами, брюками чи спідницею.",
+   "details": [
+    "Розмір універсальний"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#161616",
+     "photos": [
+      "DcksorJIq_x_f2",
+      "DcksorJIq_x_f9",
+      "DcksorJIq_x_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DcksorJIq_x_f2",
+    "DcksorJIq_x_f9",
+    "DcksorJIq_x_f5"
+   ],
+   "source": "DcksorJIq_x",
+   "date": "2026-08-28",
+   "isNew": false
+  },
+  {
+   "slug": "vitrovka",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Вітровка",
+   "price": 1490,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "46–48"
+   ],
+   "lead": "Легкість, комфорт і стиль: вітровка + джинси — ідеальне поєднання для прохолодних осінніх днів.",
+   "details": [
+    "Розміри: 42–44, 46–48",
+    "Джинси до образу — 1 800 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Олива",
+     "hex": "#9a9a86",
+     "photos": [
+      "DdYNMymogoX_f2",
+      "DdYNMymogoX_f5",
+      "DdYNMymogoX_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DdYNMymogoX_f2",
+    "DdYNMymogoX_f5",
+    "DdYNMymogoX_f9"
+   ],
+   "source": "DdYNMymogoX",
+   "date": "2026-09-17",
+   "isNew": false
+  },
+  {
+   "slug": "shubka-ukrainskyi-brend",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Шубка",
+   "price": 3990,
+   "old": null,
+   "sale": true,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Ідеальна шубка від українського бренду — мʼяка, тепла й неймовірно приємна до тіла. Зараз на SALE.",
+   "details": [
+    "Український бренд",
+    "Sale"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#e6ddcc",
+     "photos": [
+      "DgFaam1oqg9_f4",
+      "DgFaam1oqg9_f6",
+      "DgFaam1oqg9_f0"
+     ]
+    }
+   ],
+   "photos": [
+    "DgFaam1oqg9_f4",
+    "DgFaam1oqg9_f6",
+    "DgFaam1oqg9_f0"
+   ],
+   "source": "DgFaam1oqg9",
+   "date": "2026-11-23",
+   "isNew": true
+  },
+  {
+   "slug": "trench-ukorochenyi-chornyi",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Укорочений тренч",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Укорочений тренч — стильна база на осінь. Легко поєднується з джинсами, брюками та сукнями.",
+   "details": [
+    "Пояс",
+    "Обʼємні рукави"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#18191b",
+     "photos": [
+      "DcIq8iiI0ys_f6",
+      "DcIq8iiI0ys_f0",
+      "DcIq8iiI0ys_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DcIq8iiI0ys_f6",
+    "DcIq8iiI0ys_f0",
+    "DcIq8iiI0ys_f7"
+   ],
+   "source": "DcIq8iiI0ys",
+   "date": "2026-08-17",
+   "isNew": false
+  },
+  {
+   "slug": "zamshevyi-pidzhak",
+   "dept": "women",
+   "cat": "jackets",
+   "brand": null,
+   "name": "Замшевий піджак",
+   "price": 2400,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Замшеві піджаки українського виробництва — та сама річ, яка додає образу особливого шарму. Мʼяка фактура та актуальний силует, від casual до жіночних образів.",
+   "details": [
+    "Українське виробництво",
+    "Мʼяка замша"
+   ],
+   "colors": [
+    {
+     "name": "Коньяк",
+     "hex": "#8a5530",
+     "photos": [
+      "DfTyC10I5Ef_f4",
+      "DfTyC10I5Ef_f8",
+      "DfTyC10I5Ef_f9"
+     ]
+    },
+    {
+     "name": "Шоколад",
+     "hex": "#5b3a2c",
+     "photos": [
+      "DdGe4RMKEz5_f3",
+      "DdGe4RMKEz5_f4"
+     ]
+    },
+    {
+     "name": "Бордо",
+     "hex": "#5c1f2a",
+     "photos": [
+      "DdGe4RMKEz5_f6",
+      "DdGe4RMKEz5_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DfTyC10I5Ef_f4",
+    "DfTyC10I5Ef_f8",
+    "DfTyC10I5Ef_f9",
+    "DdGe4RMKEz5_f3",
+    "DdGe4RMKEz5_f4",
+    "DdGe4RMKEz5_f6",
+    "DdGe4RMKEz5_f7"
+   ],
+   "source": "DdGe4RMKEz5",
+   "date": "2026-11-04",
+   "isNew": true
+  },
+  {
+   "slug": "pidzhak-ekoshkira-shorty",
+   "dept": "women",
+   "cat": "jackets",
+   "brand": null,
+   "name": "Піджак з екошкіри і шорти",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Піджак",
+     "price": 3590,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Шорти",
+     "price": 1790,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Стильний дует для ефектних образів: піджак з екошкіри та шорти — поєднання, яке додає образу характеру та особливого шарму.",
+   "details": [
+    "Піджак — 3 590 ₴",
+    "Шорти — 1 790 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "Df0FGKpo2-v_f2",
+      "Df0FGKpo2-v_f4",
+      "Df0FGKpo2-v_f8",
+      "Df0FGKpo2-v_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Df0FGKpo2-v_f2",
+    "Df0FGKpo2-v_f4",
+    "Df0FGKpo2-v_f8",
+    "Df0FGKpo2-v_f9"
+   ],
+   "source": "Df0FGKpo2-v",
+   "date": "2026-11-16",
+   "isNew": true
+  },
+  {
+   "slug": "zhaket-z-poiasom",
+   "dept": "women",
+   "cat": "jackets",
+   "brand": null,
+   "name": "Жакет з поясом",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Підбірка стильних жакетів, які легко доповнять будь-який образ — від класики до актуальних акцентів.",
+   "details": [
+    "Пояс на талії"
+   ],
+   "colors": [
+    {
+     "name": "Бордо",
+     "hex": "#6a1729",
+     "photos": [
+      "DgQWGvXoHr6_0",
+      "DgQWGvXoHr6_f4",
+      "DgQWGvXoHr6_f5"
+     ]
+    },
+    {
+     "name": "Шоколад",
+     "hex": "#3c2722",
+     "photos": [
+      "DgQWGvXoHr6_f1"
+     ]
+    },
+    {
+     "name": "Сірий",
+     "hex": "#9b9b9b",
+     "photos": [
+      "DgQWGvXoHr6_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DgQWGvXoHr6_0",
+    "DgQWGvXoHr6_f4",
+    "DgQWGvXoHr6_f5",
+    "DgQWGvXoHr6_f1",
+    "DgQWGvXoHr6_f9"
+   ],
+   "source": "DgQWGvXoHr6",
+   "date": "2026-11-27",
+   "isNew": true
+  },
+  {
+   "slug": "pidzhak-teplyi",
+   "dept": "women",
+   "cat": "jackets",
+   "brand": null,
+   "name": "Теплий піджак",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Теплий піджак — стиль і комфорт у кожній деталі. Ідеальний для прохолодних днів, легко поєднується з джинсами, брюками та спідницями.",
+   "details": [
+    "Подовжений",
+    "Утеплений"
+   ],
+   "colors": [
+    {
+     "name": "Сірий",
+     "hex": "#6c6d70",
+     "photos": [
+      "DfIYDPZIg8q_f1",
+      "DfIYDPZIg8q_f2"
+     ]
+    },
+    {
+     "name": "Бордо",
+     "hex": "#6b1b2d",
+     "photos": [
+      "DfIYDPZIg8q_f8"
+     ]
+    },
+    {
+     "name": "Кемел",
+     "hex": "#b99b74",
+     "photos": [
+      "DfIYDPZIg8q_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DfIYDPZIg8q_f1",
+    "DfIYDPZIg8q_f2",
+    "DfIYDPZIg8q_f8",
+    "DfIYDPZIg8q_f9"
+   ],
+   "source": "DfIYDPZIg8q",
+   "date": "2026-10-30",
+   "isNew": false
+  },
+  {
+   "slug": "pidzhak-kashemirovyi",
+   "dept": "women",
+   "cat": "jackets",
+   "brand": null,
+   "name": "Кашеміровий піджак",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Кашеміровий піджак + сірі джинси — ідеальна формула стильного образу.",
+   "details": [
+    "Кашемір"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#2d211d",
+     "photos": [
+      "DekFRbtIUPy_f2",
+      "DekFRbtIUPy_f6",
+      "DekFRbtIUPy_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DekFRbtIUPy_f2",
+    "DekFRbtIUPy_f6",
+    "DekFRbtIUPy_f9"
+   ],
+   "source": "DekFRbtIUPy",
+   "date": "2026-10-16",
+   "isNew": false
+  },
+  {
+   "slug": "pidzhak-long-dzhynsy",
+   "dept": "women",
+   "cat": "jackets",
+   "brand": null,
+   "name": "Піджак, лонгслів і джинси",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Піджак",
+     "price": 2550,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Лонгслів",
+     "price": 990,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Джинси",
+     "price": 2690,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Коли хочеться виглядати стильно без зайвих зусиль: піджак + лонг + джинси — ідеальна база на осінь. Кожну річ можна взяти окремо.",
+   "details": [
+    "Піджак — 2 550 ₴",
+    "Лонгслів — 990 ₴",
+    "Джинси — 2 690 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#33241f",
+     "photos": [
+      "DeLszKAI5b4_f4",
+      "DeLszKAI5b4_f5",
+      "DeLszKAI5b4_f0"
+     ]
+    }
+   ],
+   "photos": [
+    "DeLszKAI5b4_f4",
+    "DeLszKAI5b4_f5",
+    "DeLszKAI5b4_f0"
+   ],
+   "source": "DeLszKAI5b4",
+   "date": "2026-10-07",
+   "isNew": false
+  },
+  {
+   "slug": "pidzhak-molochnyi-briuky-shokolad",
+   "dept": "women",
+   "cat": "jackets",
+   "brand": null,
+   "name": "Молочний піджак і шоколадні брюки",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Піджак",
+     "price": 3500,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Брюки",
+     "price": 1650,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Пояс",
+     "price": 1000,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Шоколадні брюки та молочний піджак — поєднання, яке виглядає неймовірно стильно. Окремі речі, які легко скласти в один гармонійний образ.",
+   "details": [
+    "Піджак — 3 500 ₴",
+    "Брюки — 1 650 ₴",
+    "Пояс — 1 000 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#ece5d6",
+     "photos": [
+      "DcyvR5oo5yp_f5",
+      "DcyvR5oo5yp_f6",
+      "DcyvR5oo5yp_f0",
+      "DcyvR5oo5yp_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DcyvR5oo5yp_f5",
+    "DcyvR5oo5yp_f6",
+    "DcyvR5oo5yp_f0",
+    "DcyvR5oo5yp_f9"
+   ],
+   "source": "DcyvR5oo5yp",
+   "date": "2026-09-02",
+   "isNew": false
+  },
+  {
+   "slug": "pidzhak-bilyi-dzhynsy",
+   "dept": "women",
+   "cat": "jackets",
+   "brand": null,
+   "name": "Білий піджак і джинси wide leg",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Піджак",
+     "price": 4500,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Джинси",
+     "price": 1800,
+     "old": null,
+     "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    }
+   ],
+   "sizes": [
+    "34",
+    "36",
+    "38",
+    "40",
+    "42"
+   ],
+   "lead": "Найактуальніша модель знову в наявності: білий піджак і широкі джинси — класика, яка завжди виглядає бездоганно.",
+   "details": [
+    "Піджак — 4 500 ₴",
+    "Джинси — 1 800 ₴, розміри 34–42"
+   ],
+   "colors": [
+    {
+     "name": "Білий",
+     "hex": "#f3f1ec",
+     "photos": [
+      "DdIphYIo7_b_f1",
+      "DdIphYIo7_b_f3",
+      "DdIphYIo7_b_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DdIphYIo7_b_f1",
+    "DdIphYIo7_b_f3",
+    "DdIphYIo7_b_f4"
+   ],
+   "source": "DdIphYIo7_b",
+   "date": "2026-09-11",
+   "isNew": false
+  },
+  {
+   "slug": "pidzhak-ukorochenyi-shtany",
+   "dept": "women",
+   "cat": "jackets",
+   "brand": null,
+   "name": "Укорочений піджак і класичні штани",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Піджак",
+     "price": 3400,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Штани",
+     "price": 1600,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Шоколадний — колір, який завжди виглядає дорого. Класичні штани + структурований укорочений піджак — тандем для щоденних образів і особливих виходів.",
+   "details": [
+    "Піджак — 3 400 ₴",
+    "Штани — 1 600 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#4a2f26",
+     "photos": [
+      "DcSsfalI12h_0",
+      "DcSsfalI12h_f2",
+      "DcSsfalI12h_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DcSsfalI12h_0",
+    "DcSsfalI12h_f2",
+    "DcSsfalI12h_f9"
+   ],
+   "source": "DcSsfalI12h",
+   "date": "2026-08-21",
+   "isNew": false
+  },
+  {
+   "slug": "pidzhak-bilyi",
+   "dept": "women",
+   "cat": "jackets",
+   "brand": null,
+   "name": "Білий піджак",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Класика, яка завжди виглядає бездоганно. Білий піджак легко стилізувати і для офісних образів, і для вечірніх виходів.",
+   "details": [
+    "В наявності"
+   ],
+   "colors": [
+    {
+     "name": "Білий",
+     "hex": "#f5f4f0",
+     "photos": [
+      "DcJhBVoo-UQ_f6",
+      "DcJhBVoo-UQ_f7",
+      "DcJhBVoo-UQ_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DcJhBVoo-UQ_f6",
+    "DcJhBVoo-UQ_f7",
+    "DcJhBVoo-UQ_f9"
+   ],
+   "source": "DcJhBVoo-UQ",
+   "date": "2026-08-17",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-zhaket-briuky-siryi",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Костюм: жакет і брюки",
+   "price": 4690,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "lead": "Костюм, який легко робить образ зібраним: жакет + брюки — ідеальна база для стильних образів на кожен день.",
+   "details": [
+    "Розміри: S, M",
+    "Жакет + брюки"
+   ],
+   "colors": [
+    {
+     "name": "Сірий",
+     "hex": "#9d9fa1",
+     "photos": [
+      "DcT87V1oWrG_f1",
+      "DcT87V1oWrG_f6",
+      "DcT87V1oWrG_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DcT87V1oWrG_f1",
+    "DcT87V1oWrG_f6",
+    "DcT87V1oWrG_f3"
+   ],
+   "source": "DcT87V1oWrG",
+   "date": "2026-08-21",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-dvobortnyi-siryi",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Сірий двобортний костюм",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Класика, яка завжди в тренді. Сірий костюм — для стильних образів на кожен день та особливих моментів.",
+   "details": [
+    "Двобортний жакет",
+    "Широкі брюки"
+   ],
+   "colors": [
+    {
+     "name": "Сірий",
+     "hex": "#6f7073",
+     "photos": [
+      "DcJIl9toqPj_f2",
+      "DcJIl9toqPj_f4",
+      "DcJIl9toqPj_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DcJIl9toqPj_f2",
+    "DcJIl9toqPj_f4",
+    "DcJIl9toqPj_f9"
+   ],
+   "source": "DcJIl9toqPj",
+   "date": "2026-08-17",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-trykotazhnyi-shyroki-shtany",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Трикотажний костюм",
+   "price": 2700,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Must-have твого гардероба: затишний, стильний і універсальний костюм — для прогулянок, подорожей та щоденних образів. Обирай свій відтінок!",
+   "details": [
+    "Светр + широкі штани",
+    "Пʼять відтінків"
+   ],
+   "colors": [
+    {
+     "name": "Червоний",
+     "hex": "#b0101f",
+     "photos": [
+      "DehmaA8oVIN_f0",
+      "DehmaA8oVIN_f3"
+     ]
+    },
+    {
+     "name": "Рожевий",
+     "hex": "#f0b8c6",
+     "photos": [
+      "DehmaA8oVIN_f1",
+      "DehmaA8oVIN_f2"
+     ]
+    },
+    {
+     "name": "Шоколад",
+     "hex": "#3a2b26",
+     "photos": [
+      "DehmaA8oVIN_f5"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#ebe4d6",
+     "photos": [
+      "DehmaA8oVIN_f7"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "DehmaA8oVIN_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DehmaA8oVIN_f0",
+    "DehmaA8oVIN_f3",
+    "DehmaA8oVIN_f1",
+    "DehmaA8oVIN_f2",
+    "DehmaA8oVIN_f5",
+    "DehmaA8oVIN_f7",
+    "DehmaA8oVIN_f9"
+   ],
+   "source": "DehmaA8oVIN",
+   "date": "2026-10-15",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-trykotazhnyi-na-blyskavtsi",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Трикотажний костюм на блискавці",
+   "price": 1990,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Твій ідеальний баланс стилю та комфорту. Мʼяка тканина, яка ніжно огортає, і сучасний крій, що пасує кожній.",
+   "details": [
+    "Кофта на блискавці + широкі штани",
+    "Розмір універсальний"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#ece5d5",
+     "photos": [
+      "De9e48Jo-kN_f1",
+      "De9e48Jo-kN_f2",
+      "De9e48Jo-kN_f9"
+     ]
+    },
+    {
+     "name": "Червоний",
+     "hex": "#b5121f",
+     "photos": [
+      "De9e48Jo-kN_f4"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "De9e48Jo-kN_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "De9e48Jo-kN_f1",
+    "De9e48Jo-kN_f2",
+    "De9e48Jo-kN_f9",
+    "De9e48Jo-kN_f4",
+    "De9e48Jo-kN_f7"
+   ],
+   "source": "De9e48Jo-kN",
+   "date": "2026-10-26",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-flisovyi",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Флісовий костюм",
+   "price": 1750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Флісові костюми — мʼякі, теплі та максимально комфортні, коли хочеться затишку й стильного образу водночас.",
+   "details": [
+    "Фліс",
+    "Кофта + штани"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#e2dacb",
+     "photos": [
+      "Df72k-eIoCG_f0",
+      "Df72k-eIoCG_f2",
+      "Df72k-eIoCG_f5"
+     ]
+    },
+    {
+     "name": "Шоколад",
+     "hex": "#3a2c27",
+     "photos": [
+      "DfkoMQnM1S2_f5",
+      "DfkoMQnM1S2_f6",
+      "DfkoMQnM1S2_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Df72k-eIoCG_f0",
+    "Df72k-eIoCG_f2",
+    "Df72k-eIoCG_f5",
+    "DfkoMQnM1S2_f5",
+    "DfkoMQnM1S2_f6",
+    "DfkoMQnM1S2_f9"
+   ],
+   "source": "Df72k-eIoCG",
+   "date": "2026-11-19",
+   "isNew": true
+  },
+  {
+   "slug": "kostium-premium-na-blyskavtsi",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Костюм преміум якості",
+   "price": 2700,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Улюблені осінні новинки — костюми преміум якості. Кофта на блискавці та прямі штани.",
+   "details": [
+    "Трикотаж",
+    "Розмір універсальний"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#3b2a23",
+     "photos": [
+      "DdY4VJeo-L0_0",
+      "DdY4VJeo-L0_f7",
+      "DdY4VJeo-L0_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DdY4VJeo-L0_0",
+    "DdY4VJeo-L0_f7",
+    "DdY4VJeo-L0_f8"
+   ],
+   "source": "DdY4VJeo-L0",
+   "date": "2026-09-17",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-zip-khudi-shtany",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Зіп-худі і штани",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Зіп-худі",
+     "price": 2800,
+     "old": null,
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "name": "Штани",
+     "price": 2400,
+     "old": null,
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": "Комфорт, який виглядає стильно: трендовий спортивний костюм для прогулянок, повсякденних справ і затишних моментів.",
+   "details": [
+    "Зіп-худі — 2 800 ₴",
+    "Штани — 2 400 ₴",
+    "Розміри S–XL"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#33251f",
+     "photos": [
+      "DdWRAmPINT3_f0",
+      "DdWRAmPINT3_f3",
+      "DdWRAmPINT3_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DdWRAmPINT3_f0",
+    "DdWRAmPINT3_f3",
+    "DdWRAmPINT3_f7"
+   ],
+   "source": "DdWRAmPINT3",
+   "date": "2026-09-16",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-sportyvnyi-shvy",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Спортивний костюм зі швами",
+   "price": 4399,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Спортивний костюм зі стильними контрастними швами: зручна посадка й акцентні деталі, які роблять його особливим.",
+   "details": [
+    "Худі + штани",
+    "Контрастні шви"
+   ],
+   "colors": [
+    {
+     "name": "Сірий",
+     "hex": "#a0a3a1",
+     "photos": [
+      "DeBa0xDoIJ0_f4",
+      "DeBa0xDoIJ0_f6",
+      "DeBa0xDoIJ0_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DeBa0xDoIJ0_f4",
+    "DeBa0xDoIJ0_f6",
+    "DeBa0xDoIJ0_f9"
+   ],
+   "source": "DeBa0xDoIJ0",
+   "date": "2026-10-03",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-sportyvnyi-oversize",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Спортивний костюм oversize",
+   "price": 2090,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Спортивний костюм, у якому комфорт зустрічається зі стилем: для прогулянок, подорожей, активного дня чи затишного образу.",
+   "details": [
+    "Худі + широкі штани"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "DdVl3xUI8qh_f3",
+      "DdVl3xUI8qh_f0"
+     ]
+    },
+    {
+     "name": "Карамель",
+     "hex": "#8a6040",
+     "photos": [
+      "DdVl3xUI8qh_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DdVl3xUI8qh_f3",
+    "DdVl3xUI8qh_f0",
+    "DdVl3xUI8qh_f5"
+   ],
+   "source": "DdVl3xUI8qh",
+   "date": "2026-09-16",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-ukrainske-vyrobnytstvo",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Світшот і джогери",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Світшот",
+     "price": 1790,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Джогери",
+     "price": 2190,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Комфорт + стиль: спортивний костюм українського виробництва. Ідеальний варіант на кожен день.",
+   "details": [
+    "Українське виробництво",
+    "Світшот — 1 790 ₴",
+    "Джогери — 2 190 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "DcVNwYwIA0L_f2",
+      "DcVNwYwIA0L_f6",
+      "DcVNwYwIA0L_f0"
+     ]
+    }
+   ],
+   "photos": [
+    "DcVNwYwIA0L_f2",
+    "DcVNwYwIA0L_f6",
+    "DcVNwYwIA0L_f0"
+   ],
+   "source": "DcVNwYwIA0L",
+   "date": "2026-08-22",
+   "isNew": false
+  },
+  {
+   "slug": "total-look-shokolad",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Шоколадний total look: жилетка, худі, джогери",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Жилетка",
+     "price": 2990,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Худі",
+     "price": 2700,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Джогери",
+     "price": 2400,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Теплий, затишний і стильний образ на прохолодні дні: обʼємна жилетка + худі + штани — комфорт, який виглядає дорого.",
+   "details": [
+    "Жилетка — 2 990 ₴",
+    "Худі — 2 700 ₴",
+    "Джогери — 2 400 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#33241e",
+     "photos": [
+      "DdnqvHuol88_f6",
+      "DdnqvHuol88_f0",
+      "DdnqvHuol88_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DdnqvHuol88_f6",
+    "DdnqvHuol88_f0",
+    "DdnqvHuol88_f8"
+   ],
+   "source": "DdnqvHuol88",
+   "date": "2026-09-23",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-sportyvnyi-v-vstavka",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Спортивний костюм з шортами",
+   "price": 1450,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Трендовий спортивний костюм: комфорт, стиль і той самий effortless look на кожен день, у прогулянках і подорожах.",
+   "details": [
+    "Бомбер + шорти",
+    "Розмір універсальний"
+   ],
+   "colors": [
+    {
+     "name": "Темно-синій",
+     "hex": "#1d2236",
+     "photos": [
+      "DclM1Vyogru_f1",
+      "DclM1Vyogru_f4"
+     ]
+    },
+    {
+     "name": "Бежевий",
+     "hex": "#c9bba6",
+     "photos": [
+      "DclM1Vyogru_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DclM1Vyogru_f1",
+    "DclM1Vyogru_f4",
+    "DclM1Vyogru_f9"
+   ],
+   "source": "DclM1Vyogru",
+   "date": "2026-08-28",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-satynovyi-bomber-shtany",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Сатиновий костюм: бомбер і штани",
+   "price": 1400,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "44–46"
+   ],
+   "lead": "Коли хочеться виглядати дорого без зайвих зусиль: бомбер + штани, ідеальна посадка і той самий сатиновий блиск. Образ на вечір, побачення чи просто для настрою.",
+   "details": [
+    "Сатин",
+    "Розміри: 42–44, 44–46",
+    "Також у шоколадному"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#121212",
+     "photos": [
+      "DcDfPxsIa3W_f1",
+      "DcDfPxsIa3W_f0",
+      "DcDfPxsIa3W_f5",
+      "DcDfPxsIa3W_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DcDfPxsIa3W_f1",
+    "DcDfPxsIa3W_f0",
+    "DcDfPxsIa3W_f5",
+    "DcDfPxsIa3W_f9"
+   ],
+   "source": "DcDfPxsIa3W",
+   "date": "2026-08-15",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-z-plashchivky",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Костюм з плащівки",
+   "price": 1250,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "44–46"
+   ],
+   "lead": "Вже третє надходження улюблених костюмів з плащівки — перші дві партії розлетілися блискавично. Легкі, комфортні й стильні.",
+   "details": [
+    "Плащівка",
+    "Розміри: 42–44, 44–46",
+    "Куртка + шорти"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#18191d",
+     "photos": [
+      "DbWHq-soklD_f3",
+      "DbWHq-soklD_f8"
+     ]
+    },
+    {
+     "name": "Бежевий",
+     "hex": "#cbbfae",
+     "photos": [
+      "DbWHq-soklD_0",
+      "DbfNttZI_NH_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DbWHq-soklD_f3",
+    "DbWHq-soklD_f8",
+    "DbWHq-soklD_0",
+    "DbfNttZI_NH_0"
+   ],
+   "source": "DbfNttZI_NH",
+   "date": "2026-08-01",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-z-lampasom",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Костюм з лампасами",
+   "price": 1550,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Тонка смужка — костюм, у якому комфорт поєднується з активним стилем. Найпопулярніші моделі довго не затримуються.",
+   "details": [
+    "Тонка смужка — 1 550 ₴",
+    "Широка смужка — 1 250 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Білий",
+     "hex": "#f2f1ee",
+     "photos": [
+      "DbLMl49IlVO_f0",
+      "DbLMl49IlVO_f1"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#141414",
+     "photos": [
+      "DbLMl49IlVO_f2"
+     ]
+    }
+   ],
+   "photos": [
+    "DbLMl49IlVO_f0",
+    "DbLMl49IlVO_f1",
+    "DbLMl49IlVO_f2"
+   ],
+   "source": "DbLMl49IlVO",
+   "date": "2026-07-24",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-z-kantom",
+   "dept": "women",
+   "cat": "suits",
+   "brand": null,
+   "name": "Костюм з кантом",
+   "price": 1250,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Широка смужка, контрастний кант і вільні штани — костюм на кожен день у чотирьох кольорах.",
+   "details": [
+    "Кофта + штани з кантом"
+   ],
+   "colors": [
+    {
+     "name": "Блакитний",
+     "hex": "#a9c6e6",
+     "photos": [
+      "DbLMl49IlVO_f3",
+      "DbLMl49IlVO_f4"
+     ]
+    },
+    {
+     "name": "Білий",
+     "hex": "#f2f1ee",
+     "photos": [
+      "DbLMl49IlVO_f5"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#141414",
+     "photos": [
+      "DbLMl49IlVO_f7"
+     ]
+    },
+    {
+     "name": "Синій",
+     "hex": "#1f2a52",
+     "photos": [
+      "DbLMl49IlVO_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DbLMl49IlVO_f3",
+    "DbLMl49IlVO_f4",
+    "DbLMl49IlVO_f5",
+    "DbLMl49IlVO_f7",
+    "DbLMl49IlVO_f9"
+   ],
+   "source": "DbLMl49IlVO",
+   "date": "2026-07-24",
+   "isNew": false
+  },
+  {
+   "slug": "kofta-teddy",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Кофта Teddy",
+   "price": 2990,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Кофти TEDDY — максимум затишку в кожній деталі. Мʼякі, пухнасті й неймовірно приємні до тіла.",
+   "details": [
+    "Фактура teddy",
+    "Розмір універсальний"
+   ],
+   "colors": [
+    {
+     "name": "Бежевий",
+     "hex": "#dcc7a6",
+     "photos": [
+      "DgNT8THIw_E_f3",
+      "DgNT8THIw_E_f5",
+      "DfB-b6uoncg_f2"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#efebe3",
+     "photos": [
+      "DfB-b6uoncg_f4",
+      "DfB-b6uoncg_f0"
+     ]
+    }
+   ],
+   "photos": [
+    "DgNT8THIw_E_f3",
+    "DgNT8THIw_E_f5",
+    "DfB-b6uoncg_f2",
+    "DfB-b6uoncg_f4",
+    "DfB-b6uoncg_f0"
+   ],
+   "source": "DgNT8THIw_E",
+   "date": "2026-11-26",
+   "isNew": true
+  },
+  {
+   "slug": "kardygan-z-poiasom",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Кардиган з поясом",
+   "price": 1800,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Кардигани, які хочеться забрати собі в кожному кольорі: від ніжних базових відтінків до акцентних. Легко поєднувати з джинсами, брюками чи спідницями.",
+   "details": [
+    "Пояс",
+    "Розмір універсальний"
+   ],
+   "colors": [
+    {
+     "name": "Рожевий",
+     "hex": "#efb9c5",
+     "photos": [
+      "Dc0IsGOoN1b_0",
+      "Dc0IsGOoN1b_f2"
+     ]
+    },
+    {
+     "name": "Лимонний",
+     "hex": "#f0e2a2",
+     "photos": [
+      "Dc0IsGOoN1b_f0",
+      "Dc0IsGOoN1b_f1"
+     ]
+    },
+    {
+     "name": "Сірий",
+     "hex": "#a5a5a7",
+     "photos": [
+      "Dc0IsGOoN1b_f3",
+      "Dc0IsGOoN1b_f4"
+     ]
+    },
+    {
+     "name": "Графіт",
+     "hex": "#4b4b4d",
+     "photos": [
+      "Dc0IsGOoN1b_f5"
+     ]
+    },
+    {
+     "name": "Шоколад",
+     "hex": "#3e2a24",
+     "photos": [
+      "Dc0IsGOoN1b_f8",
+      "Dc0IsGOoN1b_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc0IsGOoN1b_0",
+    "Dc0IsGOoN1b_f2",
+    "Dc0IsGOoN1b_f0",
+    "Dc0IsGOoN1b_f1",
+    "Dc0IsGOoN1b_f3",
+    "Dc0IsGOoN1b_f4",
+    "Dc0IsGOoN1b_f5",
+    "Dc0IsGOoN1b_f8",
+    "Dc0IsGOoN1b_f9"
+   ],
+   "source": "Dc0IsGOoN1b",
+   "date": "2026-09-03",
+   "isNew": false
+  },
+  {
+   "slug": "svetr-na-blyskavtsi-kontrast",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Светр на блискавці з контрастними манжетами",
+   "price": 1900,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Трендовий светр на блискавці: контрастні манжети та комір — ідеальне доповнення до образів.",
+   "details": [
+    "Блискавка",
+    "Контрастні манжети"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#141414",
+     "photos": [
+      "DecXgfcIrVE_f1",
+      "DecXgfcIrVE_f2"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#efeadf",
+     "photos": [
+      "DecXgfcIrVE_f5",
+      "DecXgfcIrVE_f6"
+     ]
+    },
+    {
+     "name": "Червоний",
+     "hex": "#c3101d",
+     "photos": [
+      "DecXgfcIrVE_f8",
+      "DecXgfcIrVE_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DecXgfcIrVE_f1",
+    "DecXgfcIrVE_f2",
+    "DecXgfcIrVE_f5",
+    "DecXgfcIrVE_f6",
+    "DecXgfcIrVE_f8",
+    "DecXgfcIrVE_f9"
+   ],
+   "source": "DecXgfcIrVE",
+   "date": "2026-10-13",
+   "isNew": false
+  },
+  {
+   "slug": "svetr-kosychka-na-blyskavtsi",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Светр з косичкою на блискавці",
+   "price": 1600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Мʼякі, теплі светрики, які хочеться носити щодня: обʼємна косичка й комір на блискавці. Ідеально з джинсами для затишного осіннього образу.",
+   "details": [
+    "Вʼязка «косичка»",
+    "Комір на блискавці"
+   ],
+   "colors": [
+    {
+     "name": "Графіт",
+     "hex": "#4a4b4d",
+     "photos": [
+      "Dezidt0opWH_f0",
+      "Dezidt0opWH_f1"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#e8e1cf",
+     "photos": [
+      "Dezidt0opWH_f4",
+      "Dezidt0opWH_f5",
+      "DeOQSjOIRFK_f1"
+     ]
+    },
+    {
+     "name": "Шоколад",
+     "hex": "#3a2620",
+     "photos": [
+      "Dezidt0opWH_f7",
+      "Dezidt0opWH_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dezidt0opWH_f0",
+    "Dezidt0opWH_f1",
+    "Dezidt0opWH_f4",
+    "Dezidt0opWH_f5",
+    "DeOQSjOIRFK_f1",
+    "Dezidt0opWH_f7",
+    "Dezidt0opWH_f8"
+   ],
+   "source": "Dezidt0opWH",
+   "date": "2026-10-22",
+   "isNew": false
+  },
+  {
+   "slug": "kofta-kosychka",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Трикотажна кофта «косичка»",
+   "price": 1600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Трикотажні кофтинки з візерунком «косичка» — затишні, ніжні та неймовірно стильні. Поєднуй з джинсами, класичними брюками чи спідницею.",
+   "details": [
+    "Розмір універсальний"
+   ],
+   "colors": [
+    {
+     "name": "Сірий",
+     "hex": "#6f7377",
+     "photos": [
+      "DfHI5_iIDEP_f6",
+      "DfHI5_iIDEP_f8",
+      "DfHI5_iIDEP_f2"
+     ]
+    },
+    {
+     "name": "Мідний",
+     "hex": "#7a3f26",
+     "photos": [
+      "Dd3oYH6o11D_f0",
+      "Dd3oYH6o11D_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DfHI5_iIDEP_f6",
+    "DfHI5_iIDEP_f8",
+    "DfHI5_iIDEP_f2",
+    "Dd3oYH6o11D_f0",
+    "Dd3oYH6o11D_f1"
+   ],
+   "source": "DfHI5_iIDEP",
+   "date": "2026-10-30",
+   "isNew": false
+  },
+  {
+   "slug": "kofta-kontrastna-z-dzhynsamy-klosh",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Трикотажна кофтинка з контрастною облямівкою",
+   "price": 1900,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Стильний образ на кожен день: трикотажна кофтинка та джинси кльош — поєднання комфорту й жіночності. Джинси кльош до образу — 1 800 ₴ (34–42).",
+   "details": [
+    "Розмір універсальний",
+    "Джинси кльош — 1 800 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Молочний з червоним",
+     "hex": "#f1ece4",
+     "photos": [
+      "DfJpbfnIO8i_f1",
+      "DfJpbfnIO8i_f2"
+     ]
+    },
+    {
+     "name": "Червоний",
+     "hex": "#c4111f",
+     "photos": [
+      "DfJpbfnIO8i_f6"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#141414",
+     "photos": [
+      "DfJpbfnIO8i_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DfJpbfnIO8i_f1",
+    "DfJpbfnIO8i_f2",
+    "DfJpbfnIO8i_f6",
+    "DfJpbfnIO8i_f3"
+   ],
+   "source": "DfJpbfnIO8i",
+   "date": "2026-10-31",
+   "isNew": false
+  },
+  {
+   "slug": "svetr-mohair-kolory",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Мʼякий светр із вʼязкою",
+   "price": 1600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Мʼякий трикотаж, приємний до тіла й ідеальний для прохолодних днів: комір і застібка на ґудзики. Легко поєднується з джинсами, брюками і спідничками.",
+   "details": [
+    "Відкладний комір",
+    "Ґудзики"
+   ],
+   "colors": [
+    {
+     "name": "Мокко",
+     "hex": "#a38f83",
+     "photos": [
+      "DeWLtDfIkTo_f1",
+      "DeWLtDfIkTo_f0"
+     ]
+    },
+    {
+     "name": "Рожевий",
+     "hex": "#e9a9cc",
+     "photos": [
+      "DeWLtDfIkTo_f5",
+      "DeWLtDfIkTo_f6"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#ece7d9",
+     "photos": [
+      "DeWLtDfIkTo_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DeWLtDfIkTo_f1",
+    "DeWLtDfIkTo_f0",
+    "DeWLtDfIkTo_f5",
+    "DeWLtDfIkTo_f6",
+    "DeWLtDfIkTo_f8"
+   ],
+   "source": "DeWLtDfIkTo",
+   "date": "2026-10-11",
+   "isNew": false
+  },
+  {
+   "slug": "kofta-argail",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Кофта oversize",
+   "price": 1600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Soft autumn mood: обʼємні кофти в пʼяти кольорах. Обирай свою й створюй той самий затишний образ. Джинси до образу — 1 800 ₴.",
+   "details": [
+    "Oversize",
+    "Джинси — 1 800 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Бордо ромб",
+     "hex": "#7d1a2a",
+     "photos": [
+      "Dc-8MM9h4MK_f3",
+      "Dc-8MM9h4MK_0"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "Dc-8MM9h4MK_f1"
+     ]
+    },
+    {
+     "name": "Сірий",
+     "hex": "#9a9a9c",
+     "photos": [
+      "Dc-8MM9h4MK_f5"
+     ]
+    },
+    {
+     "name": "Шоколад",
+     "hex": "#3d2a24",
+     "photos": [
+      "Dc-8MM9h4MK_f7"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#e6dfcf",
+     "photos": [
+      "Dc-8MM9h4MK_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc-8MM9h4MK_f3",
+    "Dc-8MM9h4MK_0",
+    "Dc-8MM9h4MK_f1",
+    "Dc-8MM9h4MK_f5",
+    "Dc-8MM9h4MK_f7",
+    "Dc-8MM9h4MK_f8"
+   ],
+   "source": "Dc-8MM9h4MK",
+   "date": "2026-09-07",
+   "isNew": false
+  },
+  {
+   "slug": "svetr-oversize-lymonnyi",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Обʼємний светр oversize",
+   "price": 1600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Тепло, затишно та стильно: обʼємні светри oversize у ніжному молочному та свіжому лимонному відтінках.",
+   "details": [
+    "Oversize",
+    "Розмір універсальний"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#efebe2",
+     "photos": [
+      "DdqNH3BolDh_f5",
+      "DdqNH3BolDh_f6"
+     ]
+    },
+    {
+     "name": "Лимонний",
+     "hex": "#e6dc8f",
+     "photos": [
+      "DdqNH3BolDh_f4",
+      "DdqNH3BolDh_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DdqNH3BolDh_f5",
+    "DdqNH3BolDh_f6",
+    "DdqNH3BolDh_f4",
+    "DdqNH3BolDh_f9"
+   ],
+   "source": "DdqNH3BolDh",
+   "date": "2026-09-24",
+   "isNew": false
+  },
+  {
+   "slug": "kofta-zhovta-pukhnasta",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Пухнаста кофта",
+   "price": 1600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Ніжна, мʼяка та неймовірно затишна кофта в ніжному жовтому відтінку: обʼємний фасон, вільні рукави та пухнаста текстура.",
+   "details": [
+    "Обʼємний фасон",
+    "Вільні рукави"
+   ],
+   "colors": [
+    {
+     "name": "Жовтий",
+     "hex": "#efe09a",
+     "photos": [
+      "Dfl769pIU14_f0",
+      "Dfl769pIU14_f4",
+      "Dfl769pIU14_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dfl769pIU14_f0",
+    "Dfl769pIU14_f4",
+    "Dfl769pIU14_f8"
+   ],
+   "source": "Dfl769pIU14",
+   "date": "2026-11-11",
+   "isNew": true
+  },
+  {
+   "slug": "kofta-na-zamochku",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Кофта на замочку",
+   "price": 1600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Стильні кофти на замочку — ідеальний варіант на кожен день. Зручні та такі, що пасуватимуть до всього.",
+   "details": [
+    "Комір на блискавці",
+    "Розмір універсальний"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#efebe0",
+     "photos": [
+      "Dca6dKBt4p6_f3",
+      "Dca6dKBt4p6_f7",
+      "Dca6dKBt4p6_f9"
+     ]
+    },
+    {
+     "name": "Рожевий",
+     "hex": "#f1bfd2",
+     "photos": [
+      "Dcazl9SNkFd_f0",
+      "Dcazl9SNkFd_f2",
+      "Dcazl9SNkFd_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dca6dKBt4p6_f3",
+    "Dca6dKBt4p6_f7",
+    "Dca6dKBt4p6_f9",
+    "Dcazl9SNkFd_f0",
+    "Dcazl9SNkFd_f2",
+    "Dcazl9SNkFd_f9"
+   ],
+   "source": "Dca6dKBt4p6",
+   "date": "2026-08-24",
+   "isNew": false
+  },
+  {
+   "slug": "kofta-kosychka-polo",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Вʼязаний светр з поло-коміром",
+   "price": 1200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Отримали ваші улюблені кофтинки в стилі відомого бренду. Кількість обмежена.",
+   "details": [
+    "Розмір універсальний",
+    "Кількість обмежена"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#141414",
+     "photos": [
+      "DdjzwyyoC9j_f1",
+      "DdjzwyyoC9j_f3"
+     ]
+    },
+    {
+     "name": "Блакитний",
+     "hex": "#a9c0e0",
+     "photos": [
+      "DdjzwyyoC9j_f6",
+      "DdjzwyyoC9j_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DdjzwyyoC9j_f1",
+    "DdjzwyyoC9j_f3",
+    "DdjzwyyoC9j_f6",
+    "DdjzwyyoC9j_f8"
+   ],
+   "source": "DdjzwyyoC9j",
+   "date": "2026-09-21",
+   "isNew": false
+  },
+  {
+   "slug": "vyazane-polo",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Вʼязане поло",
+   "price": 1200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Ніжне вʼязане поло з фактурним візерунком — стильна базова модель, яка поєднує комфорт і жіночність.",
+   "details": [
+    "Фактурна вʼязка",
+    "Поло-комір"
+   ],
+   "colors": [
+    {
+     "name": "Рожевий",
+     "hex": "#efb3c4",
+     "photos": [
+      "DfiCLvjIfa3_f1",
+      "DfiCLvjIfa3_f6"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#eee9dc",
+     "photos": [
+      "DfiCLvjIfa3_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DfiCLvjIfa3_f1",
+    "DfiCLvjIfa3_f6",
+    "DfiCLvjIfa3_f3"
+   ],
+   "source": "DfiCLvjIfa3",
+   "date": "2026-11-09",
+   "isNew": true
+  },
+  {
+   "slug": "kardygan-korotkyi",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Короткий кардиган",
+   "price": 1300,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Короткі кардигани — стильний акцент образу. Ідеально поєднуються з джинсами, спідницями та улюбленими брюками.",
+   "details": [
+    "Ґудзики",
+    "Розмір універсальний"
+   ],
+   "colors": [
+    {
+     "name": "Мокко",
+     "hex": "#7d6a5d",
+     "photos": [
+      "DfRTHa1I6uE_f2",
+      "DfRTHa1I6uE_f0"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#ebe3cf",
+     "photos": [
+      "DfRTHa1I6uE_f5",
+      "DfRTHa1I6uE_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DfRTHa1I6uE_f2",
+    "DfRTHa1I6uE_f0",
+    "DfRTHa1I6uE_f5",
+    "DfRTHa1I6uE_f6"
+   ],
+   "source": "DfRTHa1I6uE",
+   "date": "2026-11-03",
+   "isNew": true
+  },
+  {
+   "slug": "kofta-vidkrytyi-vyriz",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Кофта з відкритим вирізом",
+   "price": 1300,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Стильна вʼязка, ефектний відкритий виріз і блискавка, що додає образу особливого шарму. Чорна — для акцентів, молочна — для ніжних образів.",
+   "details": [
+    "Відкриті плечі",
+    "Блискавка"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#141414",
+     "photos": [
+      "DewIOxiIwrh_f3",
+      "DewIOxiIwrh_f5"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#ece5d4",
+     "photos": [
+      "DewIOxiIwrh_f2"
+     ]
+    }
+   ],
+   "photos": [
+    "DewIOxiIwrh_f3",
+    "DewIOxiIwrh_f5",
+    "DewIOxiIwrh_f2"
+   ],
+   "source": "DewIOxiIwrh",
+   "date": "2026-10-21",
+   "isNew": false
+  },
+  {
+   "slug": "svetr-na-gudzykakh",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Светрик на ґудзиках",
+   "price": 1200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Теплі светрики на ґудзиках — мʼякі, затишні та ідеальні для прохолодних днів.",
+   "details": [
+    "Ґудзики",
+    "Обʼємний крій"
+   ],
+   "colors": [
+    {
+     "name": "Сірий",
+     "hex": "#a7a8aa",
+     "photos": [
+      "DeGf3GkIyP9_f2",
+      "DeGf3GkIyP9_f8"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#ece6d6",
+     "photos": [
+      "DeGf3GkIyP9_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DeGf3GkIyP9_f2",
+    "DeGf3GkIyP9_f8",
+    "DeGf3GkIyP9_f4"
+   ],
+   "source": "DeGf3GkIyP9",
+   "date": "2026-10-05",
+   "isNew": false
+  },
+  {
+   "slug": "zip-khudi-pryntom",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Зіп-худі з принтом",
+   "price": 1700,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Зіп-худі oversize з акцентним принтом-поцілунками на капюшоні та спині й зручною застібкою на блискавці.",
+   "details": [
+    "Oversize",
+    "Принт на капюшоні та спині"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#efebe3",
+     "photos": [
+      "DeD_lILIyyh_f2",
+      "DeD_lILIyyh_f6"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#141414",
+     "photos": [
+      "DeD_lILIyyh_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DeD_lILIyyh_f2",
+    "DeD_lILIyyh_f6",
+    "DeD_lILIyyh_f3"
+   ],
+   "source": "DeD_lILIyyh",
+   "date": "2026-10-04",
+   "isNew": false
+  },
+  {
+   "slug": "khudi-universalne",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Худі",
+   "price": 1900,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Худі доступні до замовлення — тепла база на кожен день.",
+   "details": [
+    "Розмір універсальний"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#f0ede7",
+     "photos": [
+      "Df4_oQZIm0e_f0",
+      "Df4_oQZIm0e_f2"
+     ]
+    }
+   ],
+   "photos": [
+    "Df4_oQZIm0e_f0",
+    "Df4_oQZIm0e_f2"
+   ],
+   "source": "Df4_oQZIm0e",
+   "date": "2026-11-18",
+   "isNew": true
+  },
+  {
+   "slug": "kofta-flisova",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Флісова кофта",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Флісові кофти — максимум затишку та комфорту. Мʼякі, теплі й приємні до тіла: ідеальний варіант для прохолодних днів.",
+   "details": [
+    "Фліс",
+    "Комір на блискавці"
+   ],
+   "colors": [
+    {
+     "name": "Рожевий",
+     "hex": "#f0a3c3",
+     "photos": [
+      "DgPL0KPI4Pg_f1",
+      "DgPL0KPI4Pg_f4"
+     ]
+    },
+    {
+     "name": "Червоний",
+     "hex": "#d01a26",
+     "photos": [
+      "DgPL0KPI4Pg_0"
+     ]
+    },
+    {
+     "name": "Сірий",
+     "hex": "#b4b4b6",
+     "photos": [
+      "DgPL0KPI4Pg_f5"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#efebe3",
+     "photos": [
+      "DgPL0KPI4Pg_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DgPL0KPI4Pg_f1",
+    "DgPL0KPI4Pg_f4",
+    "DgPL0KPI4Pg_0",
+    "DgPL0KPI4Pg_f5",
+    "DgPL0KPI4Pg_f9"
+   ],
+   "source": "DgPL0KPI4Pg",
+   "date": "2026-11-27",
+   "isNew": true
+  },
+  {
+   "slug": "kofta-ukrainskyi-brend",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Трикотажна кофта від українського бренду",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Трикотажні кофти від відомого українського бренду: стильний дизайн, якісний трикотаж і комфорт у кожній деталі.",
+   "details": [
+    "Український бренд"
+   ],
+   "colors": [
+    {
+     "name": "Олива",
+     "hex": "#8c9a1e",
+     "photos": [
+      "DgN14IhIcBv_f1",
+      "DgN14IhIcBv_f3"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "DgN14IhIcBv_f4"
+     ]
+    },
+    {
+     "name": "Сірий",
+     "hex": "#5f6063",
+     "photos": [
+      "DgN14IhIcBv_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DgN14IhIcBv_f1",
+    "DgN14IhIcBv_f3",
+    "DgN14IhIcBv_f4",
+    "DgN14IhIcBv_f6"
+   ],
+   "source": "DgN14IhIcBv",
+   "date": "2026-11-26",
+   "isNew": true
+  },
+  {
+   "slug": "kofta-shtany-chervone-oblyamivka",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Кофтинка і штани",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Кофтинка",
+     "price": 1900,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Штани",
+     "price": 1450,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Знову отримали: кофтинка з контрастною облямівкою і прямі штани.",
+   "details": [
+    "Кофтинка — 1 900 ₴",
+    "Штани — 1 450 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#efebe4",
+     "photos": [
+      "Df-QUKbozBi_f2",
+      "Df-QUKbozBi_f5",
+      "Df-QUKbozBi_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Df-QUKbozBi_f2",
+    "Df-QUKbozBi_f5",
+    "Df-QUKbozBi_f9"
+   ],
+   "source": "Df-QUKbozBi",
+   "date": "2026-11-20",
+   "isNew": true
+  },
+  {
+   "slug": "kardygan-podovzhenyi-synii",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Подовжений кардиган",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Стиль у деталях: кардиган насиченого синього відтінку та лосини з акцентом на пальчик — must-have цього сезону.",
+   "details": [
+    "Довжина міді"
+   ],
+   "colors": [
+    {
+     "name": "Синій",
+     "hex": "#2a3fb0",
+     "photos": [
+      "DeHwCvQoHtn_f2",
+      "DeHwCvQoHtn_f4",
+      "DeHwCvQoHtn_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DeHwCvQoHtn_f2",
+    "DeHwCvQoHtn_f4",
+    "DeHwCvQoHtn_f8"
+   ],
+   "source": "DeHwCvQoHtn",
+   "date": "2026-10-05",
+   "isNew": false
+  },
+  {
+   "slug": "suknia-chorna-mini",
+   "dept": "women",
+   "cat": "dresses",
+   "brand": null,
+   "name": "Чорна сукня",
+   "price": 3990,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Чорна сукня — безпрограшна класика, яка завжди в тренді. Елегантність, жіночність і стиль в одному образі.",
+   "details": [
+    "Довжина міні",
+    "Високе горло"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#121212",
+     "photos": [
+      "Df1U3oAoBZT_f2",
+      "Df1U3oAoBZT_f3",
+      "Df1U3oAoBZT_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "Df1U3oAoBZT_f2",
+    "Df1U3oAoBZT_f3",
+    "Df1U3oAoBZT_f6"
+   ],
+   "source": "Df1U3oAoBZT",
+   "date": "2026-11-17",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-maksi-rubchyk",
+   "dept": "women",
+   "cat": "dresses",
+   "brand": null,
+   "name": "Сукня максі в рубчик",
+   "price": 2550,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Сукня, яка підкреслює силует і додає образу елегантності: довжина максі, фактурний рубчик і лаконічний крій, який завжди актуальний.",
+   "details": [
+    "Довжина максі",
+    "Фактурний рубчик",
+    "Розмір універсальний"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#121212",
+     "photos": [
+      "DegTkfgoJcF_f6",
+      "DegTkfgoJcF_f1",
+      "DfE6l8fI0Zq_f0",
+      "DfE6l8fI0Zq_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DegTkfgoJcF_f6",
+    "DegTkfgoJcF_f1",
+    "DfE6l8fI0Zq_f0",
+    "DfE6l8fI0Zq_f8"
+   ],
+   "source": "DegTkfgoJcF",
+   "date": "2026-10-29",
+   "isNew": false
+  },
+  {
+   "slug": "suknia-rozkishna",
+   "dept": "women",
+   "cat": "dresses",
+   "brand": null,
+   "name": "Сукня з довгим рукавом",
+   "price": 1550,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Розкішна сукня до свят і на кожен день — легка, жіночна, з довгим рукавом.",
+   "details": [
+    "Довгий рукав"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#121212",
+     "photos": [
+      "DfzVmNKotsU_f6",
+      "DfzVmNKotsU_f8"
+     ]
+    },
+    {
+     "name": "Шоколад",
+     "hex": "#6b4a35",
+     "photos": [
+      "DfzVmNKotsU_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DfzVmNKotsU_f6",
+    "DfzVmNKotsU_f8",
+    "DfzVmNKotsU_f3"
+   ],
+   "source": "DfzVmNKotsU",
+   "date": "2026-11-16",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-v-horoshok",
+   "dept": "women",
+   "cat": "dresses",
+   "brand": null,
+   "name": "Сукня в горошок",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Сукні, у які неможливо не закохатися: жіночність, елегантність і стиль у кожній детальці. Для особливих моментів і не тільки.",
+   "details": [
+    "Обʼємні рукави",
+    "Пишна спідниця"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "DgSXOsBoD2l_f1",
+      "DgSXOsBoD2l_f2",
+      "DgSXOsBoD2l_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DgSXOsBoD2l_f1",
+    "DgSXOsBoD2l_f2",
+    "DgSXOsBoD2l_f5"
+   ],
+   "source": "DgSXOsBoD2l",
+   "date": "2026-11-28",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-otaje-trykotazh",
+   "dept": "women",
+   "cat": "dresses",
+   "brand": "O.taje",
+   "name": "Трикотажна сукня O.taje",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Трикотажна сукня від O.taje — ідеальне поєднання комфорту, жіночності та стильного силуету. Та сама річ, у якій хочеться бути щодня.",
+   "details": [
+    "Довжина максі",
+    "Високе горло"
+   ],
+   "colors": [
+    {
+     "name": "Сірий",
+     "hex": "#77787b",
+     "photos": [
+      "Dfc22DJoLfD_0",
+      "Dfc22DJoLfD_f2",
+      "Dfc22DJoLfD_f6"
+     ]
+    },
+    {
+     "name": "Олива",
+     "hex": "#5d6a3a",
+     "photos": [
+      "Dfc22DJoLfD_f8"
+     ]
+    },
+    {
+     "name": "Теракота",
+     "hex": "#9b4a2a",
+     "photos": [
+      "Dfc22DJoLfD_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dfc22DJoLfD_0",
+    "Dfc22DJoLfD_f2",
+    "Dfc22DJoLfD_f6",
+    "Dfc22DJoLfD_f8",
+    "Dfc22DJoLfD_f9"
+   ],
+   "source": "Dfc22DJoLfD",
+   "date": "2026-11-07",
+   "isNew": true
+  },
+  {
+   "slug": "mala-chorna-suknia-sitka",
+   "dept": "women",
+   "cat": "dresses",
+   "brand": null,
+   "name": "Маленька чорна сукня",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Маленька чорна сукня, яка завжди доречна: елегантність, жіночність і бездоганний стиль. Підкреслить красу й подарує впевненість у кожному русі.",
+   "details": [
+    "Сітка з драпіруванням",
+    "Довжина міні"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#121212",
+     "photos": [
+      "Dd_eV9ANBWQ_f5",
+      "Dd_eV9ANBWQ_f4",
+      "Dd_eV9ANBWQ_f8",
+      "Dd_eV9ANBWQ_0"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd_eV9ANBWQ_f5",
+    "Dd_eV9ANBWQ_f4",
+    "Dd_eV9ANBWQ_f8",
+    "Dd_eV9ANBWQ_0"
+   ],
+   "source": "Dd_eV9ANBWQ",
+   "date": "2026-10-02",
+   "isNew": false
+  },
+  {
+   "slug": "sarafan",
+   "dept": "women",
+   "cat": "dresses",
+   "brand": null,
+   "name": "Сарафан",
+   "price": 2850,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": "Сарафан, який закохує з першого погляду: легкий і жіночний. З лонгом — актуальний образ на осінь. У наявності у двох трендових кольорах.",
+   "details": [
+    "Розміри: XS, S, M, L",
+    "Лонг до образу — 990 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Сливовий",
+     "hex": "#6e1f45",
+     "photos": [
+      "DcGR5VIog5C_f1",
+      "DcGR5VIog5C_f3",
+      "DcGR5VIog5C_f5",
+      "DcGR5VIog5C_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DcGR5VIog5C_f1",
+    "DcGR5VIog5C_f3",
+    "DcGR5VIog5C_f5",
+    "DcGR5VIog5C_0"
+   ],
+   "source": "DcGR5VIog5C",
+   "date": "2026-09-19",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsy-klosh",
+   "dept": "women",
+   "cat": "jeans",
+   "brand": null,
+   "name": "Джинси кльош",
+   "price": 1800,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "34",
+    "36",
+    "38",
+    "40",
+    "42"
+   ],
+   "lead": "Джинси кльош красиво доповнюють силует — з обʼємним светром виходить ідеальна осіння класика.",
+   "details": [
+    "Розміри: 34, 36, 38, 40, 42",
+    "Висока посадка"
+   ],
+   "colors": [
+    {
+     "name": "Синій",
+     "hex": "#22325e",
+     "photos": [
+      "Dd3oYH6o11D_f5",
+      "Dd3oYH6o11D_f8"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#141414",
+     "photos": [
+      "DeOQSjOIRFK_f5",
+      "DeOQSjOIRFK_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd3oYH6o11D_f5",
+    "Dd3oYH6o11D_f8",
+    "DeOQSjOIRFK_f5",
+    "DeOQSjOIRFK_f9"
+   ],
+   "source": "Dd3oYH6o11D",
+   "date": "2026-10-08",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsy-baggy-long",
+   "dept": "women",
+   "cat": "jeans",
+   "brand": null,
+   "name": "Джинси і лонг",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Джинси",
+     "price": 2690,
+     "old": null,
+     "sizes": [
+      "34",
+      "36",
+      "38",
+      "40"
+     ]
+    },
+    {
+     "name": "Лонг",
+     "price": 990,
+     "old": null,
+     "sizes": [
+      "XS",
+      "S",
+      "M"
+     ]
+    }
+   ],
+   "sizes": [
+    "34",
+    "36",
+    "38",
+    "40"
+   ],
+   "lead": "Джинси + лонг — ідеальна база на кожен день: комфортно, стильно й легко поєднати з будь-яким образом.",
+   "details": [
+    "Джинси — 2 690 ₴, розміри 34–40",
+    "Лонг — 990 ₴, розміри XS–M"
+   ],
+   "colors": [
+    {
+     "name": "Блакитний денім",
+     "hex": "#7d96b6",
+     "photos": [
+      "DcLeT2AIBUR_f4",
+      "DcLeT2AIBUR_f3",
+      "DcLeT2AIBUR_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DcLeT2AIBUR_f4",
+    "DcLeT2AIBUR_f3",
+    "DcLeT2AIBUR_f9"
+   ],
+   "source": "DcLeT2AIBUR",
+   "date": "2026-08-18",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsy-shyroki-temni",
+   "dept": "women",
+   "cat": "jeans",
+   "brand": null,
+   "name": "Широкі джинси і лонг",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Джинси",
+     "price": 1600,
+     "old": null,
+     "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "name": "Лонг",
+     "price": 1050,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "34",
+    "36",
+    "38",
+    "40",
+    "42"
+   ],
+   "lead": "Новий образ, який точно захочеться забрати собі: стильні джинси + базовий лонг. Вже в наявності.",
+   "details": [
+    "Джинси — 1 600 ₴, розміри 34–42",
+    "Лонг — 1 050 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Темний денім",
+     "hex": "#25272d",
+     "photos": [
+      "DcMSL0hoLwT_f0",
+      "DcMSL0hoLwT_f2",
+      "DcMSL0hoLwT_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DcMSL0hoLwT_f0",
+    "DcMSL0hoLwT_f2",
+    "DcMSL0hoLwT_f7"
+   ],
+   "source": "DcMSL0hoLwT",
+   "date": "2026-08-18",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsy-siri-long",
+   "dept": "women",
+   "cat": "jeans",
+   "brand": null,
+   "name": "Сірі джинси і лонг",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Джинси",
+     "price": 1600,
+     "old": null,
+     "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "name": "Лонг",
+     "price": 1390,
+     "old": null,
+     "sizes": [
+      "XS",
+      "S",
+      "M"
+     ]
+    }
+   ],
+   "sizes": [
+    "34",
+    "36",
+    "38",
+    "40",
+    "42"
+   ],
+   "lead": "Джинси + лонг — база, яка завжди виглядає стильно. Комфортний і універсальний образ на кожен день.",
+   "details": [
+    "Джинси — 1 600 ₴, розміри 34–42",
+    "Лонг — 1 390 ₴, розміри XS–M"
+   ],
+   "colors": [
+    {
+     "name": "Сірий денім",
+     "hex": "#8f8e87",
+     "photos": [
+      "DcNfgsxoAXm_f0",
+      "DcNfgsxoAXm_f2",
+      "DcNfgsxoAXm_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DcNfgsxoAXm_f0",
+    "DcNfgsxoAXm_f2",
+    "DcNfgsxoAXm_f4"
+   ],
+   "source": "DcNfgsxoAXm",
+   "date": "2026-08-19",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsy-korychnevi-long",
+   "dept": "women",
+   "cat": "jeans",
+   "brand": null,
+   "name": "Джинси з ефектом варіння і лонг",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Джинси",
+     "price": 1800,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Лонг",
+     "price": 1100,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Джинси + лонг — ідеальне поєднання на кожен день: зручно, стильно та легко комбінується з улюбленими аксесуарами.",
+   "details": [
+    "Джинси — 1 800 ₴",
+    "Лонг — 1 100 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Коричневий денім",
+     "hex": "#4e3f35",
+     "photos": [
+      "DcgcRr5Iduc_f0",
+      "DcgcRr5Iduc_f2",
+      "DcgcRr5Iduc_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DcgcRr5Iduc_f0",
+    "DcgcRr5Iduc_f2",
+    "DcgcRr5Iduc_f6"
+   ],
+   "source": "DcgcRr5Iduc",
+   "date": "2026-08-26",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsy-v-kamintsiakh",
+   "dept": "women",
+   "cat": "jeans",
+   "brand": null,
+   "name": "Джинси в камінцях і біла сорочка",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Сорочка",
+     "price": 1400,
+     "old": null,
+     "sizes": [
+      "S",
+      "M",
+      "L"
+     ]
+    },
+    {
+     "name": "Джинси",
+     "price": 2100,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": "Біла сорочка + джинси в камінцях: класика, яка заграла по-новому. Стильно, жіночно і з ноткою блиску.",
+   "details": [
+    "Сорочка — 1 400 ₴, розміри S, M, L",
+    "Джинси — 2 100 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Синій денім",
+     "hex": "#3d5a85",
+     "photos": [
+      "DcRUx_hIT-m_f2",
+      "DcRUx_hIT-m_f5",
+      "DcRUx_hIT-m_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DcRUx_hIT-m_f2",
+    "DcRUx_hIT-m_f5",
+    "DcRUx_hIT-m_f8"
+   ],
+   "source": "DcRUx_hIT-m",
+   "date": "2026-08-20",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsy-siri-sorochka-klitynka",
+   "dept": "women",
+   "cat": "jeans",
+   "brand": null,
+   "name": "Сірі джинси і сорочка в клітинку",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Джинси",
+     "price": 2690,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Сорочка",
+     "price": 1790,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Комфортний образ, який легко стилізувати під будь-який настрій: сорочка в клітинку і сірі джинси. База, яка завжди виглядає актуально.",
+   "details": [
+    "Джинси — 2 690 ₴",
+    "Сорочка — 1 790 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Сірий",
+     "hex": "#a7a6a2",
+     "photos": [
+      "DeSLEXPoTN0_f1",
+      "DeSLEXPoTN0_f4",
+      "DeSLEXPoTN0_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DeSLEXPoTN0_f1",
+    "DeSLEXPoTN0_f4",
+    "DeSLEXPoTN0_f8"
+   ],
+   "source": "DeSLEXPoTN0",
+   "date": "2026-10-09",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsy-bili",
+   "dept": "women",
+   "cat": "jeans",
+   "brand": null,
+   "name": "Білі джинси",
+   "price": 1800,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Білі джинси + сатинова майка = поєднання, яке завжди виглядає дорого та стильно. На кожен день, побачення чи вечірню прогулянку.",
+   "details": [
+    "Прямий крій",
+    "Сатинова майка до образу — 1 390 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Білий",
+     "hex": "#f4f3ef",
+     "photos": [
+      "DbS63JYIebd_f9",
+      "DbS63JYIebd_f0",
+      "DbS63JYIebd_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DbS63JYIebd_f9",
+    "DbS63JYIebd_f0",
+    "DbS63JYIebd_f8"
+   ],
+   "source": "DbS63JYIebd",
+   "date": "2026-07-27",
+   "isNew": false
+  },
+  {
+   "slug": "shtany-vovna-100",
+   "dept": "women",
+   "cat": "bottoms",
+   "brand": null,
+   "name": "Класичні штани зі 100% вовни",
+   "price": 3490,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Класичні штани зі 100% натуральної вовни: вишуканий силует, бездоганна посадка та комфорт, що відчувається в кожній деталі. Елегантна база поза часом.",
+   "details": [
+    "100% натуральна вовна",
+    "Лонг до образу — 1 050 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Теракота",
+     "hex": "#8d2a1f",
+     "photos": [
+      "DfzlWs7ona6_f1",
+      "DfzlWs7ona6_f4",
+      "DfzlWs7ona6_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DfzlWs7ona6_f1",
+    "DfzlWs7ona6_f4",
+    "DfzlWs7ona6_f8"
+   ],
+   "source": "DfzlWs7ona6",
+   "date": "2026-11-16",
+   "isNew": true
+  },
+  {
+   "slug": "shtany-trykotazhni",
+   "dept": "women",
+   "cat": "bottoms",
+   "brand": null,
+   "name": "Трикотажні штани",
+   "price": 2190,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Трикотажні штани, які поєднують комфорт і стиль: мʼякі, приємні до тіла, довгий крій красиво сідає по фігурі.",
+   "details": [
+    "Довгий широкий крій",
+    "Два кольори"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#eeebe4",
+     "photos": [
+      "DdmSkgBodLO_f2",
+      "DdmSkgBodLO_f4"
+     ]
+    },
+    {
+     "name": "Сірий",
+     "hex": "#8c8d90",
+     "photos": [
+      "DdmSkgBodLO_f6",
+      "DdmSkgBodLO_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DdmSkgBodLO_f2",
+    "DdmSkgBodLO_f4",
+    "DdmSkgBodLO_f6",
+    "DdmSkgBodLO_f8"
+   ],
+   "source": "DdmSkgBodLO",
+   "date": "2026-09-22",
+   "isNew": false
+  },
+  {
+   "slug": "dzhohery-flisovi",
+   "dept": "women",
+   "cat": "bottoms",
+   "brand": null,
+   "name": "Флісові джогери",
+   "price": 1350,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Флісові джогери — must-have холодного сезону. Мʼякі, теплі та комфортні, ідеальні для щоденних образів.",
+   "details": [
+    "Фліс",
+    "Пояс на резинці"
+   ],
+   "colors": [
+    {
+     "name": "Рожевий",
+     "hex": "#ea79b5",
+     "photos": [
+      "Df9F1ewIoIo_f4"
+     ]
+    },
+    {
+     "name": "Сірий",
+     "hex": "#77787a",
+     "photos": [
+      "Df9F1ewIoIo_f6"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#141414",
+     "photos": [
+      "Df9F1ewIoIo_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Df9F1ewIoIo_f4",
+    "Df9F1ewIoIo_f6",
+    "Df9F1ewIoIo_f8"
+   ],
+   "source": "Df9F1ewIoIo",
+   "date": "2026-11-20",
+   "isNew": true
+  },
+  {
+   "slug": "shtany-satynovi-shokolad",
+   "dept": "women",
+   "cat": "bottoms",
+   "brand": null,
+   "name": "Сатинові штани і лонг",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Штани",
+     "price": 1400,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Лонг",
+     "price": 990,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Сатинові штани — та сама база, яка зробить кожен образ особливим. З лонгом — стильне й комфортне поєднання на кожен день.",
+   "details": [
+    "Штани — 1 400 ₴",
+    "Лонг — 990 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#5a3725",
+     "photos": [
+      "Dcg3cNJIrA3_f2",
+      "Dcg3cNJIrA3_f4",
+      "Dcg3cNJIrA3_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dcg3cNJIrA3_f2",
+    "Dcg3cNJIrA3_f4",
+    "Dcg3cNJIrA3_f8"
+   ],
+   "source": "Dcg3cNJIrA3",
+   "date": "2026-08-26",
+   "isNew": false
+  },
+  {
+   "slug": "shtany-satynovi-rozhevi",
+   "dept": "women",
+   "cat": "bottoms",
+   "brand": null,
+   "name": "Рожеві сатинові штани і майка",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Штани",
+     "price": 1600,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Майка",
+     "price": 1390,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Ніжність, яка закохує з першого погляду: сатинові рожеві штани та майка. Легкий блиск тканини, комфортна посадка і жіночний силует.",
+   "details": [
+    "Штани — 1 600 ₴",
+    "Майка — 1 390 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Рожевий",
+     "hex": "#efc4d4",
+     "photos": [
+      "DbTfT-sIeTj_f3",
+      "DbTfT-sIeTj_f6",
+      "DbTfT-sIeTj_f9",
+      "DbTfT-sIeTj_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DbTfT-sIeTj_f3",
+    "DbTfT-sIeTj_f6",
+    "DbTfT-sIeTj_f9",
+    "DbTfT-sIeTj_0"
+   ],
+   "source": "DbTfT-sIeTj",
+   "date": "2026-07-27",
+   "isNew": false
+  },
+  {
+   "slug": "shtany-sorochka-long",
+   "dept": "women",
+   "cat": "bottoms",
+   "brand": null,
+   "name": "Штани, лонг і сорочка",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Штани",
+     "price": 1650,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Лонг",
+     "price": 890,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Сорочка",
+     "price": 1690,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Твій новий образ уже чекає на тебе: широкі штани, базовий лонг і сорочка лаймового відтінку.",
+   "details": [
+    "Штани — 1 650 ₴",
+    "Лонг — 890 ₴",
+    "Сорочка — 1 690 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "Dcc6xQDIr8-_f1",
+      "Dcc6xQDIr8-_f5",
+      "Dcc6xQDIr8-_f0"
+     ]
+    }
+   ],
+   "photos": [
+    "Dcc6xQDIr8-_f1",
+    "Dcc6xQDIr8-_f5",
+    "Dcc6xQDIr8-_f0"
+   ],
+   "source": "Dcc6xQDIr8-",
+   "date": "2026-08-25",
+   "isNew": false
+  },
+  {
+   "slug": "spidnytsia-bluza-satyn",
+   "dept": "women",
+   "cat": "bottoms",
+   "brand": null,
+   "name": "Сатинова спідниця і блуза",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Спідниця",
+     "price": 1400,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Блуза",
+     "price": 1400,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Сатинова спідниця + сатинова блуза — образ, який виглядає ніжно, жіночно та дорого.",
+   "details": [
+    "Спідниця — 1 400 ₴",
+    "Блуза — 1 400 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад / молочний",
+     "hex": "#5b4033",
+     "photos": [
+      "Dc5TCLvNJSw_f3",
+      "Dc5TCLvNJSw_f6",
+      "Dc5TCLvNJSw_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc5TCLvNJSw_f3",
+    "Dc5TCLvNJSw_f6",
+    "Dc5TCLvNJSw_f9"
+   ],
+   "source": "Dc5TCLvNJSw",
+   "date": "2026-09-05",
+   "isNew": false
+  },
+  {
+   "slug": "long-polo",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Лонг-поло",
+   "price": 1200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Лонги-поло поєднали в собі комфорт базового лонга та елегантність класичного коміра-поло. Ідеальні для стильних образів на щодень.",
+   "details": [
+    "Комір-поло",
+    "Ґудзики"
+   ],
+   "colors": [
+    {
+     "name": "Рожевий",
+     "hex": "#e7a2cf",
+     "photos": [
+      "DePe2PVIKg0_f1",
+      "DePe2PVIKg0_f0"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#efeadf",
+     "photos": [
+      "DePe2PVIKg0_f5"
+     ]
+    },
+    {
+     "name": "Сірий меланж",
+     "hex": "#b5b5b5",
+     "photos": [
+      "DePe2PVIKg0_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DePe2PVIKg0_f1",
+    "DePe2PVIKg0_f0",
+    "DePe2PVIKg0_f5",
+    "DePe2PVIKg0_f8"
+   ],
+   "source": "DePe2PVIKg0",
+   "date": "2026-10-08",
+   "isNew": false
+  },
+  {
+   "slug": "long-merezhyvnyi",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Мереживний лонг",
+   "price": 800,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Мереживні лонги — жіночність у кожній деталі.",
+   "details": [
+    "Мереживний комір"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#141414",
+     "photos": [
+      "DeQ3r6zIU1p_f1"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#efebe2",
+     "photos": [
+      "DeQ3r6zIU1p_f5"
+     ]
+    },
+    {
+     "name": "Шоколад",
+     "hex": "#3b2420",
+     "photos": [
+      "DeQ3r6zIU1p_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DeQ3r6zIU1p_f1",
+    "DeQ3r6zIU1p_f5",
+    "DeQ3r6zIU1p_f8"
+   ],
+   "source": "DeQ3r6zIU1p",
+   "date": "2026-10-09",
+   "isNew": false
+  },
+  {
+   "slug": "futbolka-polo",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Футболка-поло",
+   "price": 1990,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Футболки-поло в сірому та молочному — базові кольори, які легко поєднувати з усім.",
+   "details": [
+    "Вʼязка",
+    "Комір-поло"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#f1eee8",
+     "photos": [
+      "DdlKaHrIfTz_f2",
+      "DdlKaHrIfTz_f3"
+     ]
+    },
+    {
+     "name": "Сірий",
+     "hex": "#7d7f84",
+     "photos": [
+      "DdlKaHrIfTz_f7",
+      "DdlKaHrIfTz_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DdlKaHrIfTz_f2",
+    "DdlKaHrIfTz_f3",
+    "DdlKaHrIfTz_f7",
+    "DdlKaHrIfTz_f8"
+   ],
+   "source": "DdlKaHrIfTz",
+   "date": "2026-09-22",
+   "isNew": false
+  },
+  {
+   "slug": "polo-trendove",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Поло",
+   "price": 990,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Поло, яке легко вписується в стильні образи: лаконічне, комфортне й актуальне — той самий must-have на кожен день.",
+   "details": [
+    "Розмір універсальний"
+   ],
+   "colors": [
+    {
+     "name": "Рожевий",
+     "hex": "#f2b6cb",
+     "photos": [
+      "Dci05bOoBv2_f2"
+     ]
+    },
+    {
+     "name": "Темно-синій",
+     "hex": "#1b2340",
+     "photos": [
+      "Dci05bOoBv2_f4"
+     ]
+    },
+    {
+     "name": "Червоний",
+     "hex": "#c4141f",
+     "photos": [
+      "Dci05bOoBv2_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dci05bOoBv2_f2",
+    "Dci05bOoBv2_f4",
+    "Dci05bOoBv2_f8"
+   ],
+   "source": "Dci05bOoBv2",
+   "date": "2026-08-27",
+   "isNew": false
+  },
+  {
+   "slug": "long-z-volanamy",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Лонг з воланами",
+   "price": 800,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Лонги з воланами — ніжність, яка додає образу особливого шарму. Обирай свій улюблений відтінок.",
+   "details": [
+    "Волани",
+    "Розмір універсальний"
+   ],
+   "colors": [
+    {
+     "name": "Блакитний",
+     "hex": "#a9c4e2",
+     "photos": [
+      "DceJ3mVoNgL_f6",
+      "DceJ3mVoNgL_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DceJ3mVoNgL_f6",
+    "DceJ3mVoNgL_f9"
+   ],
+   "source": "DceJ3mVoNgL",
+   "date": "2026-08-25",
+   "isNew": false
+  },
+  {
+   "slug": "maika-satynova-merezhyvo",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Сатинова майка з мереживом",
+   "price": 1390,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": "Сатинова майка: ніжний блиск, мереживо по краю й асиметричний поділ — жіночна база для стильних образів.",
+   "details": [
+    "Сатин + мереживо",
+    "Розміри: S, M, L"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#efe8d8",
+     "photos": [
+      "DcQFIm1IsKs_f1",
+      "DcQFIm1IsKs_f7",
+      "DcQFIm1IsKs_f8"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#141414",
+     "photos": [
+      "DbS63JYIebd_f7",
+      "DbS63JYIebd_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DcQFIm1IsKs_f1",
+    "DcQFIm1IsKs_f7",
+    "DcQFIm1IsKs_f8",
+    "DbS63JYIebd_f7",
+    "DbS63JYIebd_f3"
+   ],
+   "source": "DcQFIm1IsKs",
+   "date": "2026-08-20",
+   "isNew": false
+  },
+  {
+   "slug": "smuhastyi-long-z-komirom",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Смугастий лонг з коміром",
+   "price": 1390,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Смугастий тренд, який легко вписати в будь-який образ: мʼякий, комфортний і стильний. Обирай свій колір — сірий чи бордовий?",
+   "details": [
+    "Білий комір"
+   ],
+   "colors": [
+    {
+     "name": "Сірий",
+     "hex": "#6b6c70",
+     "photos": [
+      "DdcCQcIIqgw_f2",
+      "DdcCQcIIqgw_f1"
+     ]
+    },
+    {
+     "name": "Бордовий",
+     "hex": "#8a6170",
+     "photos": [
+      "DdcCQcIIqgw_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DdcCQcIIqgw_f2",
+    "DdcCQcIIqgw_f1",
+    "DdcCQcIIqgw_0"
+   ],
+   "source": "DdcCQcIIqgw",
+   "date": "2026-09-18",
+   "isNew": false
+  },
+  {
+   "slug": "long-chervoni-smuzhky",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Лонг у червону смужку",
+   "price": 1100,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Червоні смужки — стильний акцент образу. Поєднуй із джинсами для повсякденного образу або додавай улюблені аксесуари.",
+   "details": [
+    "Комір-поло на блискавці"
+   ],
+   "colors": [
+    {
+     "name": "Червоний / білий",
+     "hex": "#c3141f",
+     "photos": [
+      "Dei3vSfoyoo_f1",
+      "Dei3vSfoyoo_f2",
+      "Dei3vSfoyoo_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "Dei3vSfoyoo_f1",
+    "Dei3vSfoyoo_f2",
+    "Dei3vSfoyoo_f7"
+   ],
+   "source": "Dei3vSfoyoo",
+   "date": "2026-10-16",
+   "isNew": false
+  },
+  {
+   "slug": "bezrukavka",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Безрукавка",
+   "price": 2200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Безрукавка — стильний акцент, який доповнить будь-який образ. Комфортна, практична й ідеальна на щодень.",
+   "details": [
+    "Стьобана"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#efebe3",
+     "photos": [
+      "DcOQRt-o4hg_f5",
+      "DcOQRt-o4hg_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DcOQRt-o4hg_f5",
+    "DcOQRt-o4hg_f7"
+   ],
+   "source": "DcOQRt-o4hg",
+   "date": "2026-08-19",
+   "isNew": false
+  },
+  {
+   "slug": "vyshyvanka",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Вишиванка",
+   "price": 1690,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": "Нова колекція вишиванок: ніжний відтінок, вишивка на рукавах і грудях. Кількість обмежена.",
+   "details": [
+    "Розміри: S, M, L",
+    "Кількість обмежена"
+   ],
+   "colors": [
+    {
+     "name": "Лимонний",
+     "hex": "#efe59a",
+     "photos": [
+      "DbSTzuDIJ6D_f2",
+      "DbSTzuDIJ6D_f6",
+      "DbSTzuDIJ6D_f8",
+      "DbSTzuDIJ6D_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DbSTzuDIJ6D_f2",
+    "DbSTzuDIJ6D_f6",
+    "DbSTzuDIJ6D_f8",
+    "DbSTzuDIJ6D_f3"
+   ],
+   "source": "DbSTzuDIJ6D",
+   "date": "2026-07-27",
+   "isNew": false
+  },
+  {
+   "slug": "sorochka-v-klitynku",
+   "dept": "women",
+   "cat": "shirts",
+   "brand": null,
+   "name": "Картата укорочена сорочка",
+   "price": 2000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": "Картаті укорочені сорочки — тренд, який легко вписати в гардероб. Поєднуй із джинсами, класичними брюками чи спідницями.",
+   "details": [
+    "Розміри: S, M, L",
+    "Обирай свою клітинку"
+   ],
+   "colors": [
+    {
+     "name": "Блакитна",
+     "hex": "#5d77a6",
+     "photos": [
+      "DdW9LgTIJjc_f0",
+      "DdW9LgTIJjc_f2"
+     ]
+    },
+    {
+     "name": "Пудрова",
+     "hex": "#c89a85",
+     "photos": [
+      "DdW9LgTIJjc_f8",
+      "DdW9LgTIJjc_f9"
+     ]
+    },
+    {
+     "name": "Коричнева",
+     "hex": "#6b5446",
+     "photos": [
+      "DgM6CK9Ibm2_f2",
+      "DgM6CK9Ibm2_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DdW9LgTIJjc_f0",
+    "DdW9LgTIJjc_f2",
+    "DdW9LgTIJjc_f8",
+    "DdW9LgTIJjc_f9",
+    "DgM6CK9Ibm2_f2",
+    "DgM6CK9Ibm2_f7"
+   ],
+   "source": "DdW9LgTIJjc",
+   "date": "2026-09-16",
+   "isNew": false
+  },
+  {
+   "slug": "bila-sorochka-oversize",
+   "dept": "women",
+   "cat": "shirts",
+   "brand": null,
+   "name": "Біла сорочка",
+   "price": 1680,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Базовий образ, який завжди виглядає стильно: біла сорочка + джинси — ідеальне поєднання на кожен день. Джинси до образу — 1 800 ₴.",
+   "details": [
+    "Oversize",
+    "Джинси — 1 800 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Білий",
+     "hex": "#f6f5f1",
+     "photos": [
+      "Dc3oGvesEue_f5",
+      "Dc3oGvesEue_f6",
+      "Dc3oGvesEue_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc3oGvesEue_f5",
+    "Dc3oGvesEue_f6",
+    "Dc3oGvesEue_f9"
+   ],
+   "source": "Dc3oGvesEue",
+   "date": "2026-09-04",
+   "isNew": false
+  },
+  {
+   "slug": "sorochka-z-poiasom-losyny",
+   "dept": "women",
+   "cat": "shirts",
+   "brand": null,
+   "name": "Сорочка з поясом і молочні лосини",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Сорочка",
+     "price": 2500,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Лосини",
+     "price": 890,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Молочні лосини + сорочка з поясом — поєднання комфорту, ніжності та стилю.",
+   "details": [
+    "Сорочка — 2 500 ₴",
+    "Лосини — 890 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#141414",
+     "photos": [
+      "DciDc-vI-mW_f2",
+      "DciDc-vI-mW_f4",
+      "DciDc-vI-mW_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DciDc-vI-mW_f2",
+    "DciDc-vI-mW_f4",
+    "DciDc-vI-mW_f8"
+   ],
+   "source": "DciDc-vI-mW",
+   "date": "2026-08-27",
+   "isNew": false
+  },
+  {
+   "slug": "korset-satynovyi-spidnytsia",
+   "dept": "women",
+   "cat": "corsets",
+   "brand": null,
+   "name": "Сатиновий корсет і спідниця",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Корсет",
+     "price": 1390,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Спідниця",
+     "price": 1999,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Комплект, який не залишиться без уваги: сатиновий корсет і спідниця з мереживом. Для особливих подій, вечірніх виходів або моментів, коли хочеться сяяти.",
+   "details": [
+    "Корсет — 1 390 ₴",
+    "Спідниця — 1 999 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Блакитний / молочний",
+     "hex": "#bcd2e6",
+     "photos": [
+      "DbU2MU3IQnT_f0",
+      "DbU2MU3IQnT_f1",
+      "DbU2MU3IQnT_f7",
+      "DbU2MU3IQnT_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DbU2MU3IQnT_f0",
+    "DbU2MU3IQnT_f1",
+    "DbU2MU3IQnT_f7",
+    "DbU2MU3IQnT_f9"
+   ],
+   "source": "DbU2MU3IQnT",
+   "date": "2026-07-28",
+   "isNew": false
+  },
+  {
+   "slug": "korset-top-horoshok",
+   "dept": "women",
+   "cat": "corsets",
+   "brand": null,
+   "name": "Атласний корсетний топ у горошок",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "name": "Корсетний топ",
+     "price": 1390,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    },
+    {
+     "name": "Спідниця",
+     "price": 1999,
+     "old": null,
+     "sizes": [
+      "Універсальний"
+     ]
+    }
+   ],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Тренд, який закохує з першого погляду: атласний корсетний топ у горошок для романтичних і стильних образів. З чорною спідницею з мереживом.",
+   "details": [
+    "Корсетний топ — 1 390 ₴",
+    "Спідниця — 1 999 ₴"
+   ],
+   "colors": [
+    {
+     "name": "Білий у горошок",
+     "hex": "#f3f1ee",
+     "photos": [
+      "DbQQWrNoNHw_0",
+      "DbQQWrNoNHw_f1",
+      "DbQQWrNoNHw_f8",
+      "DbQQWrNoNHw_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DbQQWrNoNHw_0",
+    "DbQQWrNoNHw_f1",
+    "DbQQWrNoNHw_f8",
+    "DbQQWrNoNHw_f3"
+   ],
+   "source": "DbQQWrNoNHw",
+   "date": "2026-07-26",
+   "isNew": false
+  },
+  {
+   "slug": "korset",
+   "dept": "women",
+   "cat": "corsets",
+   "brand": null,
+   "name": "Корсет",
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": "Корсети, які створюють той самий ефект «вау»: підкреслюють фігуру, додають образу жіночності й легко стають головним акцентом луку.",
+   "details": [
+    "Кілька кольорів"
+   ],
+   "colors": [
+    {
+     "name": "Сірий",
+     "hex": "#a8adb3",
+     "photos": [
+      "Dcp2AENI_53_f1"
+     ]
+    },
+    {
+     "name": "Рожевий",
+     "hex": "#f19ac0",
+     "photos": [
+      "Dcp2AENI_53_f8"
+     ]
+    },
+    {
+     "name": "Шоколад",
+     "hex": "#4b2a22",
+     "photos": [
+      "Dcp2AENI_53_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "Dcp2AENI_53_f1",
+    "Dcp2AENI_53_f8",
+    "Dcp2AENI_53_f6"
+   ],
+   "source": "Dcp2AENI_53",
+   "date": "2026-08-30",
+   "isNew": false
+  }
+ ]
+}
